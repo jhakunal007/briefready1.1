@@ -1,0 +1,5078 @@
+[
+ {
+  "id": "C001",
+  "category": "Scope",
+  "text": "We have irrevocably ruled out the photo gallery. Launch no later than 11 August 2032.",
+  "expected": {
+   "gallery": "no",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C002",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031; We have irrevocably ruled out the contact form.",
+  "expected": {
+   "form": "no",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C003",
+  "category": "Scope",
+  "text": "We have irrevocably ruled out the shopping cart\n• Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "cart": "no",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C004",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai.\nWe have irrevocably ruled out the checkout.",
+  "expected": {
+   "checkout": "no",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C005",
+  "category": "Scope",
+  "text": "Our steering committee put the booking system on ice. We need it by 29 February 2031.",
+  "expected": {
+   "booking": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C006",
+  "category": "Scope",
+  "text": "Deadline 2030-11-01. I will supply the photos; Our steering committee put the blog on ice.",
+  "expected": {
+   "blog": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C007",
+  "category": "Scope",
+  "text": "Our steering committee put the customer login on ice\n• Go live on 04/06/2030. Budget do lakh rupaye hai.",
+  "expected": {
+   "login": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C008",
+  "category": "Scope",
+  "text": "Launch by 8 June 2031. Launch by 1 July 2031.\nOur steering committee put the SEO on ice.",
+  "expected": {
+   "seo": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C009",
+  "category": "Scope",
+  "text": "Please refrain from adding the newsletter, even for the pilot. Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "newsletter": "no",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C010",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai; Please refrain from adding the live chat, even for the pilot.",
+  "expected": {
+   "chat": "no",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C011",
+  "category": "Scope",
+  "text": "Please refrain from adding the location map, even for the pilot\n• Launch by 8 June 2031. Launch by 1 July 2031.",
+  "expected": {
+   "map": "no",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C012",
+  "category": "Scope",
+  "text": "Use a simple style. We supply the copy.\nPlease refrain from adding the search bar, even for the pilot.",
+  "expected": {
+   "search": "no",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C013",
+  "category": "Scope",
+  "text": "Our team has reservations about the contact form. Go live on 04/06/2030. Budget do lakh rupaye hai.",
+  "expected": {
+   "form": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C014",
+  "category": "Scope",
+  "text": "Launch by 8 June 2031. Launch by 1 July 2031; Our team has reservations about the shopping cart.",
+  "expected": {
+   "cart": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C015",
+  "category": "Scope",
+  "text": "Our team has reservations about the checkout\n• Use a simple style. We supply the copy.",
+  "expected": {
+   "checkout": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C016",
+  "category": "Scope",
+  "text": "We can spend up to ₹75,000. No online payments.\nOur team has reservations about the gift wrapping selector.",
+  "expected": {
+   "gift": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C017",
+  "category": "Scope",
+  "text": "The blog is a non-negotiable requirement. Launch by 8 June 2031. Launch by 1 July 2031.",
+  "expected": {
+   "blog": "yes",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C018",
+  "category": "Scope",
+  "text": "Use a simple style. We supply the copy; The customer login is a non-negotiable requirement.",
+  "expected": {
+   "login": "yes",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C019",
+  "category": "Scope",
+  "text": "The SEO is a non-negotiable requirement\n• We can spend up to ₹75,000. No online payments.",
+  "expected": {
+   "seo": "yes",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C020",
+  "category": "Scope",
+  "text": "We need 5 pages: Home, Support and FAQ.\nThe admin dashboard is a non-negotiable requirement.",
+  "expected": {
+   "admin": "yes",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C021",
+  "category": "Scope",
+  "text": "We are still weighing the merits of the live chat. Use a simple style. We supply the copy.",
+  "expected": {
+   "chat": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C022",
+  "category": "Scope",
+  "text": "We can spend up to ₹75,000. No online payments; We are still weighing the merits of the location map.",
+  "expected": {
+   "map": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C023",
+  "category": "Scope",
+  "text": "We are still weighing the merits of the search bar\n• We need 5 pages: Home, Support and FAQ.",
+  "expected": {
+   "search": "open",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C024",
+  "category": "Scope",
+  "text": "Launch no later than 11 August 2032.\nWe are still weighing the merits of the product catalogue.",
+  "expected": {
+   "catalogue": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C025",
+  "category": "Scope",
+  "text": "The shopping cart remains in limbo until funding clears. We can spend up to ₹75,000. No online payments.",
+  "expected": {
+   "cart": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C026",
+  "category": "Scope",
+  "text": "We need 5 pages: Home, Support and FAQ; The checkout remains in limbo until funding clears.",
+  "expected": {
+   "checkout": "open",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C027",
+  "category": "Scope",
+  "text": "The gift wrapping selector remains in limbo until funding clears\n• Launch no later than 11 August 2032.",
+  "expected": {
+   "gift": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C028",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031.\nThe photo gallery remains in limbo until funding clears.",
+  "expected": {
+   "gallery": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C029",
+  "category": "Scope",
+  "text": "The customer login is expressly outside the scope of this agreement. We need 5 pages: Home, Support and FAQ.",
+  "expected": {
+   "login": "no",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C030",
+  "category": "Scope",
+  "text": "Launch no later than 11 August 2032; The SEO is expressly outside the scope of this agreement.",
+  "expected": {
+   "seo": "no",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C031",
+  "category": "Scope",
+  "text": "The admin dashboard is expressly outside the scope of this agreement\n• We need it by 29 February 2031.",
+  "expected": {
+   "admin": "no",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C032",
+  "category": "Scope",
+  "text": "Deadline 2030-11-01. I will supply the photos.\nThe booking system is expressly outside the scope of this agreement.",
+  "expected": {
+   "booking": "no",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C033",
+  "category": "Scope",
+  "text": "The location map is under consideration by finance. Launch no later than 11 August 2032.",
+  "expected": {
+   "map": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C034",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031; The search bar is under consideration by finance.",
+  "expected": {
+   "search": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C035",
+  "category": "Scope",
+  "text": "The product catalogue is under consideration by finance\n• Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "catalogue": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C036",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai.\nThe newsletter is under consideration by finance.",
+  "expected": {
+   "newsletter": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C037",
+  "category": "Scope",
+  "text": "The checkout is compulsory at launch. We need it by 29 February 2031.",
+  "expected": {
+   "checkout": "yes",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C038",
+  "category": "Scope",
+  "text": "Deadline 2030-11-01. I will supply the photos; The gift wrapping selector is compulsory at launch.",
+  "expected": {
+   "gift": "yes",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C039",
+  "category": "Scope",
+  "text": "The photo gallery is compulsory at launch\n• Go live on 04/06/2030. Budget do lakh rupaye hai.",
+  "expected": {
+   "gallery": "yes",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C040",
+  "category": "Scope",
+  "text": "Launch by 8 June 2031. Launch by 1 July 2031.\nThe contact form is compulsory at launch.",
+  "expected": {
+   "form": "yes",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C041",
+  "category": "Scope",
+  "text": "The SEO would be desirable, funds permitting. Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "seo": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C042",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai; The admin dashboard would be desirable, funds permitting.",
+  "expected": {
+   "admin": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C043",
+  "category": "Scope",
+  "text": "The booking system would be desirable, funds permitting\n• Launch by 8 June 2031. Launch by 1 July 2031.",
+  "expected": {
+   "booking": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C044",
+  "category": "Scope",
+  "text": "Use a simple style. We supply the copy.\nThe blog would be desirable, funds permitting.",
+  "expected": {
+   "blog": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C045",
+  "category": "Scope",
+  "text": "We are divided over the search bar. Go live on 04/06/2030. Budget do lakh rupaye hai.",
+  "expected": {
+   "search": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C046",
+  "category": "Scope",
+  "text": "Launch by 8 June 2031. Launch by 1 July 2031; We are divided over the product catalogue.",
+  "expected": {
+   "catalogue": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C047",
+  "category": "Scope",
+  "text": "We are divided over the newsletter\n• Use a simple style. We supply the copy.",
+  "expected": {
+   "newsletter": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C048",
+  "category": "Scope",
+  "text": "We can spend up to ₹75,000. No online payments.\nWe are divided over the live chat.",
+  "expected": {
+   "chat": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C049",
+  "category": "Scope",
+  "text": "Please do not forget to include the gift wrapping selector. Launch by 8 June 2031. Launch by 1 July 2031.",
+  "expected": {
+   "gift": "yes",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C050",
+  "category": "Scope",
+  "text": "Use a simple style. We supply the copy; Please do not forget to include the photo gallery.",
+  "expected": {
+   "gallery": "yes",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C051",
+  "category": "Scope",
+  "text": "Please do not forget to include the contact form\n• We can spend up to ₹75,000. No online payments.",
+  "expected": {
+   "form": "yes",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C052",
+  "category": "Scope",
+  "text": "We need 5 pages: Home, Support and FAQ.\nPlease do not forget to include the shopping cart.",
+  "expected": {
+   "cart": "yes",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C053",
+  "category": "Scope",
+  "text": "We cannot commit to the admin dashboard at this stage. Use a simple style. We supply the copy.",
+  "expected": {
+   "admin": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C054",
+  "category": "Scope",
+  "text": "We can spend up to ₹75,000. No online payments; We cannot commit to the booking system at this stage.",
+  "expected": {
+   "booking": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C055",
+  "category": "Scope",
+  "text": "We cannot commit to the blog at this stage\n• We need 5 pages: Home, Support and FAQ.",
+  "expected": {
+   "blog": "open",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C056",
+  "category": "Scope",
+  "text": "Launch no later than 11 August 2032.\nWe cannot commit to the customer login at this stage.",
+  "expected": {
+   "login": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C057",
+  "category": "Scope",
+  "text": "The product catalogue is contingent on written authorisation. We can spend up to ₹75,000. No online payments.",
+  "expected": {
+   "catalogue": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C058",
+  "category": "Scope",
+  "text": "We need 5 pages: Home, Support and FAQ; The newsletter is contingent on written authorisation.",
+  "expected": {
+   "newsletter": "open",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C059",
+  "category": "Scope",
+  "text": "The live chat is contingent on written authorisation\n• Launch no later than 11 August 2032.",
+  "expected": {
+   "chat": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C060",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031.\nThe location map is contingent on written authorisation.",
+  "expected": {
+   "map": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C061",
+  "category": "Scope",
+  "text": "The photo gallery has been earmarked for a subsequent release. We need 5 pages: Home, Support and FAQ.",
+  "expected": {
+   "gallery": "open",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C062",
+  "category": "Scope",
+  "text": "Launch no later than 11 August 2032; The contact form has been earmarked for a subsequent release.",
+  "expected": {
+   "form": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C063",
+  "category": "Scope",
+  "text": "The shopping cart has been earmarked for a subsequent release\n• We need it by 29 February 2031.",
+  "expected": {
+   "cart": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C064",
+  "category": "Scope",
+  "text": "Deadline 2030-11-01. I will supply the photos.\nThe checkout has been earmarked for a subsequent release.",
+  "expected": {
+   "checkout": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C065",
+  "category": "Scope",
+  "text": "The booking system has been signed off for the first release. Launch no later than 11 August 2032.",
+  "expected": {
+   "booking": "yes",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C066",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031; The blog has been signed off for the first release.",
+  "expected": {
+   "blog": "yes",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C067",
+  "category": "Scope",
+  "text": "The customer login has been signed off for the first release\n• Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "login": "yes",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C068",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai.\nThe SEO has been signed off for the first release.",
+  "expected": {
+   "seo": "yes",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C069",
+  "category": "Scope",
+  "text": "The committee remains undecided about the newsletter. We need it by 29 February 2031.",
+  "expected": {
+   "newsletter": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C070",
+  "category": "Scope",
+  "text": "Deadline 2030-11-01. I will supply the photos; The committee remains undecided about the live chat.",
+  "expected": {
+   "chat": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C071",
+  "category": "Scope",
+  "text": "The committee remains undecided about the location map\n• Go live on 04/06/2030. Budget do lakh rupaye hai.",
+  "expected": {
+   "map": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C072",
+  "category": "Scope",
+  "text": "Launch by 8 June 2031. Launch by 1 July 2031.\nThe committee remains undecided about the search bar.",
+  "expected": {
+   "search": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C073",
+  "category": "Scope",
+  "text": "The contact form is a stretch goal for the pilot. Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "form": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C074",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai; The shopping cart is a stretch goal for the pilot.",
+  "expected": {
+   "cart": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C075",
+  "category": "Scope",
+  "text": "The checkout is a stretch goal for the pilot\n• Launch by 8 June 2031. Launch by 1 July 2031.",
+  "expected": {
+   "checkout": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C076",
+  "category": "Scope",
+  "text": "Use a simple style. We supply the copy.\nThe gift wrapping selector is a stretch goal for the pilot.",
+  "expected": {
+   "gift": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C077",
+  "category": "Scope",
+  "text": "We have no objections to the blog. Go live on 04/06/2030. Budget do lakh rupaye hai.",
+  "expected": {
+   "blog": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C078",
+  "category": "Scope",
+  "text": "Launch by 8 June 2031. Launch by 1 July 2031; We have no objections to the customer login.",
+  "expected": {
+   "login": "open",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C079",
+  "category": "Scope",
+  "text": "We have no objections to the SEO\n• Use a simple style. We supply the copy.",
+  "expected": {
+   "seo": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C080",
+  "category": "Scope",
+  "text": "We can spend up to ₹75,000. No online payments.\nWe have no objections to the admin dashboard.",
+  "expected": {
+   "admin": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C081",
+  "category": "Scope",
+  "text": "The live chat was explicitly vetoed by the owner. Launch by 8 June 2031. Launch by 1 July 2031.",
+  "expected": {
+   "chat": "hold",
+   "timing": "conflict"
+  }
+ },
+ {
+  "id": "C082",
+  "category": "Scope",
+  "text": "Use a simple style. We supply the copy; The location map was explicitly vetoed by the owner.",
+  "expected": {
+   "map": "hold",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C083",
+  "category": "Scope",
+  "text": "The search bar was explicitly vetoed by the owner\n• We can spend up to ₹75,000. No online payments.",
+  "expected": {
+   "search": "hold",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C084",
+  "category": "Scope",
+  "text": "We need 5 pages: Home, Support and FAQ.\nThe product catalogue was explicitly vetoed by the owner.",
+  "expected": {
+   "catalogue": "hold",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C085",
+  "category": "Scope",
+  "text": "The shopping cart is still awaiting clearance. Use a simple style. We supply the copy.",
+  "expected": {
+   "cart": "open",
+   "style": "open",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C086",
+  "category": "Scope",
+  "text": "We can spend up to ₹75,000. No online payments; The checkout is still awaiting clearance.",
+  "expected": {
+   "checkout": "open",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C087",
+  "category": "Scope",
+  "text": "The gift wrapping selector is still awaiting clearance\n• We need 5 pages: Home, Support and FAQ.",
+  "expected": {
+   "gift": "open",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C088",
+  "category": "Scope",
+  "text": "Launch no later than 11 August 2032.\nThe photo gallery is still awaiting clearance.",
+  "expected": {
+   "gallery": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C089",
+  "category": "Scope",
+  "text": "The customer login must ship as part of the initial rollout. We can spend up to ₹75,000. No online payments.",
+  "expected": {
+   "login": "yes",
+   "budget": "=up to ₹75,000",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C090",
+  "category": "Scope",
+  "text": "We need 5 pages: Home, Support and FAQ; The SEO must ship as part of the initial rollout.",
+  "expected": {
+   "seo": "yes",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C091",
+  "category": "Scope",
+  "text": "The admin dashboard must ship as part of the initial rollout\n• Launch no later than 11 August 2032.",
+  "expected": {
+   "admin": "yes",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C092",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031.\nThe booking system must ship as part of the initial rollout.",
+  "expected": {
+   "booking": "yes",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C093",
+  "category": "Scope",
+  "text": "Please forgo the location map entirely. We need 5 pages: Home, Support and FAQ.",
+  "expected": {
+   "map": "no",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C094",
+  "category": "Scope",
+  "text": "Launch no later than 11 August 2032; Please forgo the search bar entirely.",
+  "expected": {
+   "search": "no",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C095",
+  "category": "Scope",
+  "text": "Please forgo the product catalogue entirely\n• We need it by 29 February 2031.",
+  "expected": {
+   "catalogue": "no",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C096",
+  "category": "Scope",
+  "text": "Deadline 2030-11-01. I will supply the photos.\nPlease forgo the newsletter entirely.",
+  "expected": {
+   "newsletter": "no",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C097",
+  "category": "Scope",
+  "text": "An investor floated the idea of a checkout. Launch no later than 11 August 2032.",
+  "expected": {
+   "checkout": "open",
+   "timing": "=no later than 11 August 2032"
+  }
+ },
+ {
+  "id": "C098",
+  "category": "Scope",
+  "text": "We need it by 29 February 2031; An investor floated the idea of a gift wrapping selector.",
+  "expected": {
+   "gift": "open",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C099",
+  "category": "Scope",
+  "text": "An investor floated the idea of a photo gallery\n• Deadline 2030-11-01. I will supply the photos.",
+  "expected": {
+   "gallery": "open",
+   "timing": "=2030-11-01",
+   "photos": "confirmed"
+  }
+ },
+ {
+  "id": "C100",
+  "category": "Scope",
+  "text": "Go live on 04/06/2030. Budget do lakh rupaye hai.\nAn investor floated the idea of a contact form.",
+  "expected": {
+   "form": "open",
+   "timing": "open",
+   "budget": "=₹2,00,000"
+  }
+ },
+ {
+  "id": "C101",
+  "category": "Budget",
+  "text": "The total budget cannot exceed seventy-five thousand rupees. Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "=Up to ₹75,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C102",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu; The total budget cannot exceed seventy-five thousand rupees.",
+  "expected": {
+   "budget": "=Up to ₹75,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C103",
+  "category": "Budget",
+  "text": "The total budget cannot exceed seventy-five thousand rupees\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "=Up to ₹75,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C104",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter.\nThe total budget cannot exceed seventy-five thousand rupees.",
+  "expected": {
+   "budget": "=Up to ₹75,000",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C105",
+  "category": "Budget",
+  "text": "Budget is between two lakh and three lakh fifty thousand rupees. Do not collect online payments. Include a menu.",
+  "expected": {
+   "budget": "=₹2,00,000 – ₹3,50,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C106",
+  "category": "Budget",
+  "text": "Add a gallery. A gallery is out of scope; Budget is between two lakh and three lakh fifty thousand rupees.",
+  "expected": {
+   "budget": "=₹2,00,000 – ₹3,50,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C107",
+  "category": "Budget",
+  "text": "Budget is between two lakh and three lakh fifty thousand rupees\n• We need either a blog or a newsletter.",
+  "expected": {
+   "budget": "=₹2,00,000 – ₹3,50,000",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C108",
+  "category": "Budget",
+  "text": "Our client will supply photos and you will write the copy.\nBudget is between two lakh and three lakh fifty thousand rupees.",
+  "expected": {
+   "budget": "=₹2,00,000 – ₹3,50,000",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C109",
+  "category": "Budget",
+  "text": "Budget ek lakh pachaas hazaar rupaye hai. Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "=₹1,50,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C110",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter; Budget ek lakh pachaas hazaar rupaye hai.",
+  "expected": {
+   "budget": "=₹1,50,000",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C111",
+  "category": "Budget",
+  "text": "Budget ek lakh pachaas hazaar rupaye hai\n• Our client will supply photos and you will write the copy.",
+  "expected": {
+   "budget": "=₹1,50,000",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C112",
+  "category": "Budget",
+  "text": "Add booking only if the owner approves.\nBudget ek lakh pachaas hazaar rupaye hai.",
+  "expected": {
+   "budget": "=₹1,50,000",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C113",
+  "category": "Budget",
+  "text": "बजट तीन लाख पच्चीस हजार रुपये है. We need either a blog or a newsletter.",
+  "expected": {
+   "budget": "=₹3,25,000",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C114",
+  "category": "Budget",
+  "text": "Our client will supply photos and you will write the copy; बजट तीन लाख पच्चीस हजार रुपये है.",
+  "expected": {
+   "budget": "=₹3,25,000",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C115",
+  "category": "Budget",
+  "text": "बजट तीन लाख पच्चीस हजार रुपये है\n• Add booking only if the owner approves.",
+  "expected": {
+   "budget": "=₹3,25,000",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C116",
+  "category": "Budget",
+  "text": "Build three pages: Home, Work and Contact.\nबजट तीन लाख पच्चीस हजार रुपये है.",
+  "expected": {
+   "budget": "=₹3,25,000",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C117",
+  "category": "Budget",
+  "text": "We can spend one crore twelve lakh sixty thousand five hundred rupees. Our client will supply photos and you will write the copy.",
+  "expected": {
+   "budget": "=₹1,12,60,500",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C118",
+  "category": "Budget",
+  "text": "Add booking only if the owner approves; We can spend one crore twelve lakh sixty thousand five hundred rupees.",
+  "expected": {
+   "budget": "=₹1,12,60,500",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C119",
+  "category": "Budget",
+  "text": "We can spend one crore twelve lakh sixty thousand five hundred rupees\n• Build three pages: Home, Work and Contact.",
+  "expected": {
+   "budget": "=₹1,12,60,500",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C120",
+  "category": "Budget",
+  "text": "Keep checkout without mandatory login.\nWe can spend one crore twelve lakh sixty thousand five hundred rupees.",
+  "expected": {
+   "budget": "=₹1,12,60,500",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C121",
+  "category": "Budget",
+  "text": "The budget is roughly three lakh rupees plus GST. Add booking only if the owner approves.",
+  "expected": {
+   "budget": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C122",
+  "category": "Budget",
+  "text": "Build three pages: Home, Work and Contact; The budget is roughly three lakh rupees plus GST.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C123",
+  "category": "Budget",
+  "text": "The budget is roughly three lakh rupees plus GST\n• Keep checkout without mandatory login.",
+  "expected": {
+   "budget": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C124",
+  "category": "Budget",
+  "text": "Build a bakery website with a contact form.\nThe budget is roughly three lakh rupees plus GST.",
+  "expected": {
+   "budget": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C125",
+  "category": "Budget",
+  "text": "Budget is ₹35,000 per month for twelve months. Build three pages: Home, Work and Contact.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C126",
+  "category": "Budget",
+  "text": "Keep checkout without mandatory login; Budget is ₹35,000 per month for twelve months.",
+  "expected": {
+   "budget": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C127",
+  "category": "Budget",
+  "text": "Budget is ₹35,000 per month for twelve months\n• Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C128",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu.\nBudget is ₹35,000 per month for twelve months.",
+  "expected": {
+   "budget": "unsettled",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C129",
+  "category": "Budget",
+  "text": "The unit price is ₹650. The budget for the build is ₹92,000. Keep checkout without mandatory login.",
+  "expected": {
+   "budget": "=₹92,000",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C130",
+  "category": "Budget",
+  "text": "Build a bakery website with a contact form; The unit price is ₹650. The budget for the build is ₹92,000.",
+  "expected": {
+   "budget": "=₹92,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C131",
+  "category": "Budget",
+  "text": "The unit price is ₹650. The budget for the build is ₹92,000\n• Do not collect online payments. Include a menu.",
+  "expected": {
+   "budget": "=₹92,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C132",
+  "category": "Budget",
+  "text": "Add a gallery. A gallery is out of scope.\nThe unit price is ₹650. The budget for the build is ₹92,000.",
+  "expected": {
+   "budget": "=₹92,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C133",
+  "category": "Budget",
+  "text": "Our spending limit is one hundred and twenty-five thousand dollars. Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "=Up to $125,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C134",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu; Our spending limit is one hundred and twenty-five thousand dollars.",
+  "expected": {
+   "budget": "=Up to $125,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C135",
+  "category": "Budget",
+  "text": "Our spending limit is one hundred and twenty-five thousand dollars\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "=Up to $125,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C136",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter.\nOur spending limit is one hundred and twenty-five thousand dollars.",
+  "expected": {
+   "budget": "=Up to $125,000",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C137",
+  "category": "Budget",
+  "text": "Budget ₹80,000. Budget ₹95,000. Do not collect online payments. Include a menu.",
+  "expected": {
+   "budget": "conflict",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C138",
+  "category": "Budget",
+  "text": "Add a gallery. A gallery is out of scope; Budget ₹80,000. Budget ₹95,000.",
+  "expected": {
+   "budget": "conflict",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C139",
+  "category": "Budget",
+  "text": "Budget ₹80,000. Budget ₹95,000\n• We need either a blog or a newsletter.",
+  "expected": {
+   "budget": "conflict",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C140",
+  "category": "Budget",
+  "text": "Our client will supply photos and you will write the copy.\nBudget ₹80,000. Budget ₹95,000.",
+  "expected": {
+   "budget": "conflict",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C141",
+  "category": "Budget",
+  "text": "Budget ₹1.5 lakh. Our budget is ₹1,50,000. Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "confirmed",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C142",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter; Budget ₹1.5 lakh. Our budget is ₹1,50,000.",
+  "expected": {
+   "budget": "confirmed",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C143",
+  "category": "Budget",
+  "text": "Budget ₹1.5 lakh. Our budget is ₹1,50,000\n• Our client will supply photos and you will write the copy.",
+  "expected": {
+   "budget": "confirmed",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C144",
+  "category": "Budget",
+  "text": "Add booking only if the owner approves.\nBudget ₹1.5 lakh. Our budget is ₹1,50,000.",
+  "expected": {
+   "budget": "confirmed",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C145",
+  "category": "Budget",
+  "text": "Budget ₹60,000 plus 18% GST. We need either a blog or a newsletter.",
+  "expected": {
+   "budget": "unsettled",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C146",
+  "category": "Budget",
+  "text": "Our client will supply photos and you will write the copy; Budget ₹60,000 plus 18% GST.",
+  "expected": {
+   "budget": "unsettled",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C147",
+  "category": "Budget",
+  "text": "Budget ₹60,000 plus 18% GST\n• Add booking only if the owner approves.",
+  "expected": {
+   "budget": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C148",
+  "category": "Budget",
+  "text": "Build three pages: Home, Work and Contact.\nBudget ₹60,000 plus 18% GST.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C149",
+  "category": "Budget",
+  "text": "We can spend ₹75,000 to ₹45,000. Our client will supply photos and you will write the copy.",
+  "expected": {
+   "budget": "unsettled",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C150",
+  "category": "Budget",
+  "text": "Add booking only if the owner approves; We can spend ₹75,000 to ₹45,000.",
+  "expected": {
+   "budget": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C151",
+  "category": "Budget",
+  "text": "We can spend ₹75,000 to ₹45,000\n• Build three pages: Home, Work and Contact.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C152",
+  "category": "Budget",
+  "text": "Keep checkout without mandatory login.\nWe can spend ₹75,000 to ₹45,000.",
+  "expected": {
+   "budget": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C153",
+  "category": "Budget",
+  "text": "The budget is ₹55,000 or USD 700. Add booking only if the owner approves.",
+  "expected": {
+   "budget": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C154",
+  "category": "Budget",
+  "text": "Build three pages: Home, Work and Contact; The budget is ₹55,000 or USD 700.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C155",
+  "category": "Budget",
+  "text": "The budget is ₹55,000 or USD 700\n• Keep checkout without mandatory login.",
+  "expected": {
+   "budget": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C156",
+  "category": "Budget",
+  "text": "Build a bakery website with a contact form.\nThe budget is ₹55,000 or USD 700.",
+  "expected": {
+   "budget": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C157",
+  "category": "Budget",
+  "text": "Our budget is INR 3,45,678.90. Build three pages: Home, Work and Contact.",
+  "expected": {
+   "budget": "=INR 3,45,678.90",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C158",
+  "category": "Budget",
+  "text": "Keep checkout without mandatory login; Our budget is INR 3,45,678.90.",
+  "expected": {
+   "budget": "=INR 3,45,678.90",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C159",
+  "category": "Budget",
+  "text": "Our budget is INR 3,45,678.90\n• Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "=INR 3,45,678.90",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C160",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu.\nOur budget is INR 3,45,678.90.",
+  "expected": {
+   "budget": "=INR 3,45,678.90",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C161",
+  "category": "Budget",
+  "text": "Our minimum budget is eighty thousand euros. Keep checkout without mandatory login.",
+  "expected": {
+   "budget": "=At least €80,000",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C162",
+  "category": "Budget",
+  "text": "Build a bakery website with a contact form; Our minimum budget is eighty thousand euros.",
+  "expected": {
+   "budget": "=At least €80,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C163",
+  "category": "Budget",
+  "text": "Our minimum budget is eighty thousand euros\n• Do not collect online payments. Include a menu.",
+  "expected": {
+   "budget": "=At least €80,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C164",
+  "category": "Budget",
+  "text": "Add a gallery. A gallery is out of scope.\nOur minimum budget is eighty thousand euros.",
+  "expected": {
+   "budget": "=At least €80,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C165",
+  "category": "Budget",
+  "text": "Maximum budget is two lakh rupees. We paid ₹20,000 last year. Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "=Up to ₹2,00,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C166",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu; Maximum budget is two lakh rupees. We paid ₹20,000 last year.",
+  "expected": {
+   "budget": "=Up to ₹2,00,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C167",
+  "category": "Budget",
+  "text": "Maximum budget is two lakh rupees. We paid ₹20,000 last year\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "=Up to ₹2,00,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C168",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter.\nMaximum budget is two lakh rupees. We paid ₹20,000 last year.",
+  "expected": {
+   "budget": "=Up to ₹2,00,000",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C169",
+  "category": "Budget",
+  "text": "The quoted budget is ₹40,000 excluding VAT. Do not collect online payments. Include a menu.",
+  "expected": {
+   "budget": "unsettled",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C170",
+  "category": "Budget",
+  "text": "Add a gallery. A gallery is out of scope; The quoted budget is ₹40,000 excluding VAT.",
+  "expected": {
+   "budget": "unsettled",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C171",
+  "category": "Budget",
+  "text": "The quoted budget is ₹40,000 excluding VAT\n• We need either a blog or a newsletter.",
+  "expected": {
+   "budget": "unsettled",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C172",
+  "category": "Budget",
+  "text": "Our client will supply photos and you will write the copy.\nThe quoted budget is ₹40,000 excluding VAT.",
+  "expected": {
+   "budget": "unsettled",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C173",
+  "category": "Budget",
+  "text": "Budget: fifty thousand to sixty thousand. Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "unsettled",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C174",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter; Budget: fifty thousand to sixty thousand.",
+  "expected": {
+   "budget": "unsettled",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C175",
+  "category": "Budget",
+  "text": "Budget: fifty thousand to sixty thousand\n• Our client will supply photos and you will write the copy.",
+  "expected": {
+   "budget": "unsettled",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C176",
+  "category": "Budget",
+  "text": "Add booking only if the owner approves.\nBudget: fifty thousand to sixty thousand.",
+  "expected": {
+   "budget": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C177",
+  "category": "Budget",
+  "text": "The budget is one lakh rupees. The final budget is ₹1,00,000. We need either a blog or a newsletter.",
+  "expected": {
+   "budget": "confirmed",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C178",
+  "category": "Budget",
+  "text": "Our client will supply photos and you will write the copy; The budget is one lakh rupees. The final budget is ₹1,00,000.",
+  "expected": {
+   "budget": "confirmed",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C179",
+  "category": "Budget",
+  "text": "The budget is one lakh rupees. The final budget is ₹1,00,000\n• Add booking only if the owner approves.",
+  "expected": {
+   "budget": "confirmed",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C180",
+  "category": "Budget",
+  "text": "Build three pages: Home, Work and Contact.\nThe budget is one lakh rupees. The final budget is ₹1,00,000.",
+  "expected": {
+   "budget": "confirmed",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C181",
+  "category": "Budget",
+  "text": "Our budget is between fifty and seventy thousand rupees. Our client will supply photos and you will write the copy.",
+  "expected": {
+   "budget": "unsettled",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C182",
+  "category": "Budget",
+  "text": "Add booking only if the owner approves; Our budget is between fifty and seventy thousand rupees.",
+  "expected": {
+   "budget": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C183",
+  "category": "Budget",
+  "text": "Our budget is between fifty and seventy thousand rupees\n• Build three pages: Home, Work and Contact.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C184",
+  "category": "Budget",
+  "text": "Keep checkout without mandatory login.\nOur budget is between fifty and seventy thousand rupees.",
+  "expected": {
+   "budget": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C185",
+  "category": "Budget",
+  "text": "The spending cap is ninety thousand rupees. Add booking only if the owner approves.",
+  "expected": {
+   "budget": "=Up to ₹90,000",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C186",
+  "category": "Budget",
+  "text": "Build three pages: Home, Work and Contact; The spending cap is ninety thousand rupees.",
+  "expected": {
+   "budget": "=Up to ₹90,000",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C187",
+  "category": "Budget",
+  "text": "The spending cap is ninety thousand rupees\n• Keep checkout without mandatory login.",
+  "expected": {
+   "budget": "=Up to ₹90,000",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C188",
+  "category": "Budget",
+  "text": "Build a bakery website with a contact form.\nThe spending cap is ninety thousand rupees.",
+  "expected": {
+   "budget": "=Up to ₹90,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C189",
+  "category": "Budget",
+  "text": "The project budget is negative five thousand rupees. Build three pages: Home, Work and Contact.",
+  "expected": {
+   "budget": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C190",
+  "category": "Budget",
+  "text": "Keep checkout without mandatory login; The project budget is negative five thousand rupees.",
+  "expected": {
+   "budget": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C191",
+  "category": "Budget",
+  "text": "The project budget is negative five thousand rupees\n• Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C192",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu.\nThe project budget is negative five thousand rupees.",
+  "expected": {
+   "budget": "unsettled",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C193",
+  "category": "Budget",
+  "text": "Budget is no more than one lakh twenty thousand rupees. Keep checkout without mandatory login.",
+  "expected": {
+   "budget": "=Up to ₹1,20,000",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C194",
+  "category": "Budget",
+  "text": "Build a bakery website with a contact form; Budget is no more than one lakh twenty thousand rupees.",
+  "expected": {
+   "budget": "=Up to ₹1,20,000",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C195",
+  "category": "Budget",
+  "text": "Budget is no more than one lakh twenty thousand rupees\n• Do not collect online payments. Include a menu.",
+  "expected": {
+   "budget": "=Up to ₹1,20,000",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C196",
+  "category": "Budget",
+  "text": "Add a gallery. A gallery is out of scope.\nBudget is no more than one lakh twenty thousand rupees.",
+  "expected": {
+   "budget": "=Up to ₹1,20,000",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C197",
+  "category": "Budget",
+  "text": "Our budget is ₹1,00,00 including all taxes. Build a bakery website with a contact form.",
+  "expected": {
+   "budget": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C198",
+  "category": "Budget",
+  "text": "Do not collect online payments. Include a menu; Our budget is ₹1,00,00 including all taxes.",
+  "expected": {
+   "budget": "unsettled",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C199",
+  "category": "Budget",
+  "text": "Our budget is ₹1,00,00 including all taxes\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "budget": "unsettled",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C200",
+  "category": "Budget",
+  "text": "We need either a blog or a newsletter.\nOur budget is ₹1,00,00 including all taxes.",
+  "expected": {
+   "budget": "unsettled",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C201",
+  "category": "Dates",
+  "text": "The site must launch before 15 April 2030. Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "=before 15 April 2030",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C202",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu; The site must launch before 15 April 2030.",
+  "expected": {
+   "timing": "=before 15 April 2030",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C203",
+  "category": "Dates",
+  "text": "The site must launch before 15 April 2030\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "=before 15 April 2030",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C204",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter.\nThe site must launch before 15 April 2030.",
+  "expected": {
+   "timing": "=before 15 April 2030",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C205",
+  "category": "Dates",
+  "text": "Launch 29 February 2100. Do not collect online payments. Include a menu.",
+  "expected": {
+   "timing": "open",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C206",
+  "category": "Dates",
+  "text": "Add a gallery. A gallery is out of scope; Launch 29 February 2100.",
+  "expected": {
+   "timing": "open",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C207",
+  "category": "Dates",
+  "text": "Launch 29 February 2100\n• We need either a blog or a newsletter.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C208",
+  "category": "Dates",
+  "text": "Our client will supply photos and you will write the copy.\nLaunch 29 February 2100.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C209",
+  "category": "Dates",
+  "text": "We will go live on 29 February 2032. Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "=29 February 2032",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C210",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter; We will go live on 29 February 2032.",
+  "expected": {
+   "timing": "=29 February 2032",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C211",
+  "category": "Dates",
+  "text": "We will go live on 29 February 2032\n• Our client will supply photos and you will write the copy.",
+  "expected": {
+   "timing": "=29 February 2032",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C212",
+  "category": "Dates",
+  "text": "Add booking only if the owner approves.\nWe will go live on 29 February 2032.",
+  "expected": {
+   "timing": "=29 February 2032",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C213",
+  "category": "Dates",
+  "text": "Launch on 2031-04-31. We need either a blog or a newsletter.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C214",
+  "category": "Dates",
+  "text": "Our client will supply photos and you will write the copy; Launch on 2031-04-31.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C215",
+  "category": "Dates",
+  "text": "Launch on 2031-04-31\n• Add booking only if the owner approves.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C216",
+  "category": "Dates",
+  "text": "Build three pages: Home, Work and Contact.\nLaunch on 2031-04-31.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C217",
+  "category": "Dates",
+  "text": "Release on 19/08/30. Our client will supply photos and you will write the copy.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C218",
+  "category": "Dates",
+  "text": "Add booking only if the owner approves; Release on 19/08/30.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C219",
+  "category": "Dates",
+  "text": "Release on 19/08/30\n• Build three pages: Home, Work and Contact.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C220",
+  "category": "Dates",
+  "text": "Keep checkout without mandatory login.\nRelease on 19/08/30.",
+  "expected": {
+   "timing": "open",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C221",
+  "category": "Dates",
+  "text": "Kickoff on 1 May 2030. Go live by 21 May 2030. Add booking only if the owner approves.",
+  "expected": {
+   "timing": "=21 May 2030",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C222",
+  "category": "Dates",
+  "text": "Build three pages: Home, Work and Contact; Kickoff on 1 May 2030. Go live by 21 May 2030.",
+  "expected": {
+   "timing": "=21 May 2030",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C223",
+  "category": "Dates",
+  "text": "Kickoff on 1 May 2030. Go live by 21 May 2030\n• Keep checkout without mandatory login.",
+  "expected": {
+   "timing": "=21 May 2030",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C224",
+  "category": "Dates",
+  "text": "Build a bakery website with a contact form.\nKickoff on 1 May 2030. Go live by 21 May 2030.",
+  "expected": {
+   "timing": "=21 May 2030",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C225",
+  "category": "Dates",
+  "text": "The invoice is due by 03 July 2031. Build three pages: Home, Work and Contact.",
+  "expected": {
+   "timing": "missing",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C226",
+  "category": "Dates",
+  "text": "Keep checkout without mandatory login; The invoice is due by 03 July 2031.",
+  "expected": {
+   "timing": "missing",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C227",
+  "category": "Dates",
+  "text": "The invoice is due by 03 July 2031\n• Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "missing",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C228",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu.\nThe invoice is due by 03 July 2031.",
+  "expected": {
+   "timing": "missing",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C229",
+  "category": "Dates",
+  "text": "Ship on 2032-08-24. Launch August 24th, 2032. Keep checkout without mandatory login.",
+  "expected": {
+   "timing": "confirmed",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C230",
+  "category": "Dates",
+  "text": "Build a bakery website with a contact form; Ship on 2032-08-24. Launch August 24th, 2032.",
+  "expected": {
+   "timing": "confirmed",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C231",
+  "category": "Dates",
+  "text": "Ship on 2032-08-24. Launch August 24th, 2032\n• Do not collect online payments. Include a menu.",
+  "expected": {
+   "timing": "confirmed",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C232",
+  "category": "Dates",
+  "text": "Add a gallery. A gallery is out of scope.\nShip on 2032-08-24. Launch August 24th, 2032.",
+  "expected": {
+   "timing": "confirmed",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C233",
+  "category": "Dates",
+  "text": "Launch between 2 March 2031 and 7 March 2031. Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "open",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C234",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu; Launch between 2 March 2031 and 7 March 2031.",
+  "expected": {
+   "timing": "open",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C235",
+  "category": "Dates",
+  "text": "Launch between 2 March 2031 and 7 March 2031\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "open",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C236",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter.\nLaunch between 2 March 2031 and 7 March 2031.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C237",
+  "category": "Dates",
+  "text": "The launch date is still up in the air. Do not collect online payments. Include a menu.",
+  "expected": {
+   "timing": "unsettled",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C238",
+  "category": "Dates",
+  "text": "Add a gallery. A gallery is out of scope; The launch date is still up in the air.",
+  "expected": {
+   "timing": "unsettled",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C239",
+  "category": "Dates",
+  "text": "The launch date is still up in the air\n• We need either a blog or a newsletter.",
+  "expected": {
+   "timing": "unsettled",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C240",
+  "category": "Dates",
+  "text": "Our client will supply photos and you will write the copy.\nThe launch date is still up in the air.",
+  "expected": {
+   "timing": "unsettled",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C241",
+  "category": "Dates",
+  "text": "Go live within three weeks of approval. Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "open",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C242",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter; Go live within three weeks of approval.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C243",
+  "category": "Dates",
+  "text": "Go live within three weeks of approval\n• Our client will supply photos and you will write the copy.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C244",
+  "category": "Dates",
+  "text": "Add booking only if the owner approves.\nGo live within three weeks of approval.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C245",
+  "category": "Dates",
+  "text": "Please launch 30th February 2032 at noon. We need either a blog or a newsletter.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C246",
+  "category": "Dates",
+  "text": "Our client will supply photos and you will write the copy; Please launch 30th February 2032 at noon.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C247",
+  "category": "Dates",
+  "text": "Please launch 30th February 2032 at noon\n• Add booking only if the owner approves.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C248",
+  "category": "Dates",
+  "text": "Build three pages: Home, Work and Contact.\nPlease launch 30th February 2032 at noon.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C249",
+  "category": "Dates",
+  "text": "Deadline is 31 December 2024. Our client will supply photos and you will write the copy.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C250",
+  "category": "Dates",
+  "text": "Add booking only if the owner approves; Deadline is 31 December 2024.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C251",
+  "category": "Dates",
+  "text": "Deadline is 31 December 2024\n• Build three pages: Home, Work and Contact.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C252",
+  "category": "Dates",
+  "text": "Keep checkout without mandatory login.\nDeadline is 31 December 2024.",
+  "expected": {
+   "timing": "open",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C253",
+  "category": "Dates",
+  "text": "We could launch around 20 May 2032. Add booking only if the owner approves.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C254",
+  "category": "Dates",
+  "text": "Build three pages: Home, Work and Contact; We could launch around 20 May 2032.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C255",
+  "category": "Dates",
+  "text": "We could launch around 20 May 2032\n• Keep checkout without mandatory login.",
+  "expected": {
+   "timing": "open",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C256",
+  "category": "Dates",
+  "text": "Build a bakery website with a contact form.\nWe could launch around 20 May 2032.",
+  "expected": {
+   "timing": "open",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C257",
+  "category": "Dates",
+  "text": "Ship by 8 January 2031. Deadline 15 February 2031. Build three pages: Home, Work and Contact.",
+  "expected": {
+   "timing": "conflict",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C258",
+  "category": "Dates",
+  "text": "Keep checkout without mandatory login; Ship by 8 January 2031. Deadline 15 February 2031.",
+  "expected": {
+   "timing": "conflict",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C259",
+  "category": "Dates",
+  "text": "Ship by 8 January 2031. Deadline 15 February 2031\n• Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "conflict",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C260",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu.\nShip by 8 January 2031. Deadline 15 February 2031.",
+  "expected": {
+   "timing": "conflict",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C261",
+  "category": "Dates",
+  "text": "Launch no earlier than 3 September 2033. Keep checkout without mandatory login.",
+  "expected": {
+   "timing": "=no earlier than 3 September 2033",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C262",
+  "category": "Dates",
+  "text": "Build a bakery website with a contact form; Launch no earlier than 3 September 2033.",
+  "expected": {
+   "timing": "=no earlier than 3 September 2033",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C263",
+  "category": "Dates",
+  "text": "Launch no earlier than 3 September 2033\n• Do not collect online payments. Include a menu.",
+  "expected": {
+   "timing": "=no earlier than 3 September 2033",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C264",
+  "category": "Dates",
+  "text": "Add a gallery. A gallery is out of scope.\nLaunch no earlier than 3 September 2033.",
+  "expected": {
+   "timing": "=no earlier than 3 September 2033",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C265",
+  "category": "Dates",
+  "text": "First draft due 6 June 2031. Final deadline 12 June 2031. Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "=12 June 2031",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C266",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu; First draft due 6 June 2031. Final deadline 12 June 2031.",
+  "expected": {
+   "timing": "=12 June 2031",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C267",
+  "category": "Dates",
+  "text": "First draft due 6 June 2031. Final deadline 12 June 2031\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "=12 June 2031",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C268",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter.\nFirst draft due 6 June 2031. Final deadline 12 June 2031.",
+  "expected": {
+   "timing": "=12 June 2031",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C269",
+  "category": "Dates",
+  "text": "We need the release by next Friday. Do not collect online payments. Include a menu.",
+  "expected": {
+   "timing": "open",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C270",
+  "category": "Dates",
+  "text": "Add a gallery. A gallery is out of scope; We need the release by next Friday.",
+  "expected": {
+   "timing": "open",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C271",
+  "category": "Dates",
+  "text": "We need the release by next Friday\n• We need either a blog or a newsletter.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C272",
+  "category": "Dates",
+  "text": "Our client will supply photos and you will write the copy.\nWe need the release by next Friday.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C273",
+  "category": "Dates",
+  "text": "Launch on or after 1 October 2033. Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "=on or after 1 October 2033",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C274",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter; Launch on or after 1 October 2033.",
+  "expected": {
+   "timing": "=on or after 1 October 2033",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C275",
+  "category": "Dates",
+  "text": "Launch on or after 1 October 2033\n• Our client will supply photos and you will write the copy.",
+  "expected": {
+   "timing": "=on or after 1 October 2033",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C276",
+  "category": "Dates",
+  "text": "Add booking only if the owner approves.\nLaunch on or after 1 October 2033.",
+  "expected": {
+   "timing": "=on or after 1 October 2033",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C277",
+  "category": "Dates",
+  "text": "Go live by 15 May 2030 only if the board agrees. We need either a blog or a newsletter.",
+  "expected": {
+   "timing": "open",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C278",
+  "category": "Dates",
+  "text": "Our client will supply photos and you will write the copy; Go live by 15 May 2030 only if the board agrees.",
+  "expected": {
+   "timing": "open",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C279",
+  "category": "Dates",
+  "text": "Go live by 15 May 2030 only if the board agrees\n• Add booking only if the owner approves.",
+  "expected": {
+   "timing": "open",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C280",
+  "category": "Dates",
+  "text": "Build three pages: Home, Work and Contact.\nGo live by 15 May 2030 only if the board agrees.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C281",
+  "category": "Dates",
+  "text": "Urgent. The deadline is 9th November 2031. Our client will supply photos and you will write the copy.",
+  "expected": {
+   "timing": "=9th November 2031",
+   "photos": "confirmed",
+   "copy": "confirmed"
+  }
+ },
+ {
+  "id": "C282",
+  "category": "Dates",
+  "text": "Add booking only if the owner approves; Urgent. The deadline is 9th November 2031.",
+  "expected": {
+   "timing": "=9th November 2031",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C283",
+  "category": "Dates",
+  "text": "Urgent. The deadline is 9th November 2031\n• Build three pages: Home, Work and Contact.",
+  "expected": {
+   "timing": "=9th November 2031",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C284",
+  "category": "Dates",
+  "text": "Keep checkout without mandatory login.\nUrgent. The deadline is 9th November 2031.",
+  "expected": {
+   "timing": "=9th November 2031",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C285",
+  "category": "Dates",
+  "text": "Launch on the 31st of June 2031. Add booking only if the owner approves.",
+  "expected": {
+   "timing": "unsettled",
+   "booking": "open"
+  }
+ },
+ {
+  "id": "C286",
+  "category": "Dates",
+  "text": "Build three pages: Home, Work and Contact; Launch on the 31st of June 2031.",
+  "expected": {
+   "timing": "unsettled",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C287",
+  "category": "Dates",
+  "text": "Launch on the 31st of June 2031\n• Keep checkout without mandatory login.",
+  "expected": {
+   "timing": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C288",
+  "category": "Dates",
+  "text": "Build a bakery website with a contact form.\nLaunch on the 31st of June 2031.",
+  "expected": {
+   "timing": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C289",
+  "category": "Dates",
+  "text": "The release is tentatively scheduled for 12 January 2030. Build three pages: Home, Work and Contact.",
+  "expected": {
+   "timing": "open",
+   "pages": "yes"
+  }
+ },
+ {
+  "id": "C290",
+  "category": "Dates",
+  "text": "Keep checkout without mandatory login; The release is tentatively scheduled for 12 January 2030.",
+  "expected": {
+   "timing": "open",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C291",
+  "category": "Dates",
+  "text": "The release is tentatively scheduled for 12 January 2030\n• Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "open",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C292",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu.\nThe release is tentatively scheduled for 12 January 2030.",
+  "expected": {
+   "timing": "open",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C293",
+  "category": "Dates",
+  "text": "The launch was postponed from 5 April 2030 to 6 April 2030. Keep checkout without mandatory login.",
+  "expected": {
+   "timing": "unsettled",
+   "checkout": "yes",
+   "login": "no"
+  }
+ },
+ {
+  "id": "C294",
+  "category": "Dates",
+  "text": "Build a bakery website with a contact form; The launch was postponed from 5 April 2030 to 6 April 2030.",
+  "expected": {
+   "timing": "unsettled",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C295",
+  "category": "Dates",
+  "text": "The launch was postponed from 5 April 2030 to 6 April 2030\n• Do not collect online payments. Include a menu.",
+  "expected": {
+   "timing": "unsettled",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C296",
+  "category": "Dates",
+  "text": "Add a gallery. A gallery is out of scope.\nThe launch was postponed from 5 April 2030 to 6 April 2030.",
+  "expected": {
+   "timing": "unsettled",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C297",
+  "category": "Dates",
+  "text": "Go live no later than 2032-12-01. Build a bakery website with a contact form.",
+  "expected": {
+   "timing": "=no later than 2032-12-01",
+   "project": "yes",
+   "form": "yes",
+   "formFields": "missing"
+  }
+ },
+ {
+  "id": "C298",
+  "category": "Dates",
+  "text": "Do not collect online payments. Include a menu; Go live no later than 2032-12-01.",
+  "expected": {
+   "timing": "=no later than 2032-12-01",
+   "payments": "no",
+   "menu": "yes"
+  }
+ },
+ {
+  "id": "C299",
+  "category": "Dates",
+  "text": "Go live no later than 2032-12-01\n• Add a gallery. A gallery is out of scope.",
+  "expected": {
+   "timing": "=no later than 2032-12-01",
+   "gallery": "conflict"
+  }
+ },
+ {
+  "id": "C300",
+  "category": "Dates",
+  "text": "We need either a blog or a newsletter.\nGo live no later than 2032-12-01.",
+  "expected": {
+   "timing": "=no later than 2032-12-01",
+   "blog": "open",
+   "newsletter": "open"
+  }
+ },
+ {
+  "id": "C301",
+  "category": "Mixed",
+  "text": "Build a web portal with SSO and CRM integration. Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "project": "yes",
+   "sso": "yes",
+   "crm": "yes",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C302",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000; Build a web portal with SSO and CRM integration.",
+  "expected": {
+   "project": "yes",
+   "sso": "yes",
+   "crm": "yes",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C303",
+  "category": "Mixed",
+  "text": "Build a web portal with SSO and CRM integration\n• Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "project": "yes",
+   "sso": "yes",
+   "crm": "yes",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C304",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow.\nBuild a web portal with SSO and CRM integration.",
+  "expected": {
+   "project": "yes",
+   "sso": "yes",
+   "crm": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C305",
+  "category": "Mixed",
+  "text": "Allow checkout without requiring a login. The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "checkout": "yes",
+   "login": "no",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C306",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due; Allow checkout without requiring a login.",
+  "expected": {
+   "checkout": "yes",
+   "login": "no",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C307",
+  "category": "Mixed",
+  "text": "Allow checkout without requiring a login\n• The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "checkout": "yes",
+   "login": "no",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C308",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031.\nAllow checkout without requiring a login.",
+  "expected": {
+   "checkout": "yes",
+   "login": "no",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C309",
+  "category": "Mixed",
+  "text": "Add a gallery. No gallery. Include a blog. Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "gallery": "conflict",
+   "blog": "yes",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C310",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow; Add a gallery. No gallery. Include a blog.",
+  "expected": {
+   "gallery": "conflict",
+   "blog": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C311",
+  "category": "Mixed",
+  "text": "Add a gallery. No gallery. Include a blog\n• बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "gallery": "conflict",
+   "blog": "yes",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C312",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget.\nAdd a gallery. No gallery. Include a blog.",
+  "expected": {
+   "gallery": "conflict",
+   "blog": "yes",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C313",
+  "category": "Mixed",
+  "text": "No newsletter or blog. Add a gallery. The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "blog": "no",
+   "newsletter": "no",
+   "gallery": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C314",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031; No newsletter or blog. Add a gallery.",
+  "expected": {
+   "blog": "no",
+   "newsletter": "no",
+   "gallery": "yes",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C315",
+  "category": "Mixed",
+  "text": "No newsletter or blog. Add a gallery\n• Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "blog": "no",
+   "newsletter": "no",
+   "gallery": "yes",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C316",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP.\nNo newsletter or blog. Add a gallery.",
+  "expected": {
+   "blog": "no",
+   "newsletter": "no",
+   "gallery": "yes",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C317",
+  "category": "Mixed",
+  "text": "Create a shop with a cart, but exclude checkout. बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "project": "yes",
+   "cart": "yes",
+   "checkout": "no",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C318",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget; Create a shop with a cart, but exclude checkout.",
+  "expected": {
+   "project": "yes",
+   "cart": "yes",
+   "checkout": "no",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C319",
+  "category": "Mixed",
+  "text": "Create a shop with a cart, but exclude checkout\n• Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "project": "yes",
+   "cart": "yes",
+   "checkout": "no",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C320",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000.\nCreate a shop with a cart, but exclude checkout.",
+  "expected": {
+   "project": "yes",
+   "cart": "yes",
+   "checkout": "no",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C321",
+  "category": "Mixed",
+  "text": "Include a booking form and a contact form. Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "booking": "yes",
+   "form": "yes",
+   "bookingFlow": "missing",
+   "formFields": "missing",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C322",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP; Include a booking form and a contact form.",
+  "expected": {
+   "booking": "yes",
+   "form": "yes",
+   "bookingFlow": "missing",
+   "formFields": "missing",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C323",
+  "category": "Mixed",
+  "text": "Include a booking form and a contact form\n• The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "booking": "yes",
+   "form": "yes",
+   "bookingFlow": "missing",
+   "formFields": "missing",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C324",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due.\nInclude a booking form and a contact form.",
+  "expected": {
+   "booking": "yes",
+   "form": "yes",
+   "bookingFlow": "missing",
+   "formFields": "missing",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C325",
+  "category": "Mixed",
+  "text": "Add a gallery and a newsletter. The former is optional. Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "gallery": "open",
+   "newsletter": "yes",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C326",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000; Add a gallery and a newsletter. The former is optional.",
+  "expected": {
+   "gallery": "open",
+   "newsletter": "yes",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C327",
+  "category": "Mixed",
+  "text": "Add a gallery and a newsletter. The former is optional\n• Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "gallery": "open",
+   "newsletter": "yes",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C328",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow.\nAdd a gallery and a newsletter. The former is optional.",
+  "expected": {
+   "gallery": "open",
+   "newsletter": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C329",
+  "category": "Mixed",
+  "text": "The client supplies the images and we write the text. The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C330",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due; The client supplies the images and we write the text.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C331",
+  "category": "Mixed",
+  "text": "The client supplies the images and we write the text\n• The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C332",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031.\nThe client supplies the images and we write the text.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C333",
+  "category": "Mixed",
+  "text": "We will provide the copy. You will provide the copy. Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "copy": "conflict",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C334",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow; We will provide the copy. You will provide the copy.",
+  "expected": {
+   "copy": "conflict",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C335",
+  "category": "Mixed",
+  "text": "We will provide the copy. You will provide the copy\n• बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "copy": "conflict",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C336",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget.\nWe will provide the copy. You will provide the copy.",
+  "expected": {
+   "copy": "conflict",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C337",
+  "category": "Mixed",
+  "text": "Build four pages: Home, About, FAQ and Support. The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "pages": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C338",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031; Build four pages: Home, About, FAQ and Support.",
+  "expected": {
+   "pages": "yes",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C339",
+  "category": "Mixed",
+  "text": "Build four pages: Home, About, FAQ and Support\n• Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "pages": "yes",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C340",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP.\nBuild four pages: Home, About, FAQ and Support.",
+  "expected": {
+   "pages": "yes",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C341",
+  "category": "Mixed",
+  "text": "Build two pages: Home, About and Contact. बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "pages": "conflict",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C342",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget; Build two pages: Home, About and Contact.",
+  "expected": {
+   "pages": "conflict",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C343",
+  "category": "Mixed",
+  "text": "Build two pages: Home, About and Contact\n• Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "pages": "conflict",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C344",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000.\nBuild two pages: Home, About and Contact.",
+  "expected": {
+   "pages": "conflict",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C345",
+  "category": "Mixed",
+  "text": "Add a newsletter now and a blog in phase two. Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "newsletter": "yes",
+   "blog": "open",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C346",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP; Add a newsletter now and a blog in phase two.",
+  "expected": {
+   "newsletter": "yes",
+   "blog": "open",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C347",
+  "category": "Mixed",
+  "text": "Add a newsletter now and a blog in phase two\n• The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "newsletter": "yes",
+   "blog": "open",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C348",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due.\nAdd a newsletter now and a blog in phase two.",
+  "expected": {
+   "newsletter": "yes",
+   "blog": "open",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C349",
+  "category": "Mixed",
+  "text": "We require a website with a blog only if legal approves the blog. Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "project": "yes",
+   "blog": "open",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C350",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000; We require a website with a blog only if legal approves the blog.",
+  "expected": {
+   "project": "yes",
+   "blog": "open",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C351",
+  "category": "Mixed",
+  "text": "We require a website with a blog only if legal approves the blog\n• Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "project": "yes",
+   "blog": "open",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C352",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow.\nWe require a website with a blog only if legal approves the blog.",
+  "expected": {
+   "project": "yes",
+   "blog": "open",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C353",
+  "category": "Mixed",
+  "text": "Require WCAG 2.2 AA compliance and multilingual support. The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "accessibility": "yes",
+   "localisation": "yes",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C354",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due; Require WCAG 2.2 AA compliance and multilingual support.",
+  "expected": {
+   "accessibility": "yes",
+   "localisation": "yes",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C355",
+  "category": "Mixed",
+  "text": "Require WCAG 2.2 AA compliance and multilingual support\n• The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "accessibility": "yes",
+   "localisation": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C356",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031.\nRequire WCAG 2.2 AA compliance and multilingual support.",
+  "expected": {
+   "accessibility": "yes",
+   "localisation": "yes",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C357",
+  "category": "Mixed",
+  "text": "We need role-based access control and faceted navigation. Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "access": "yes",
+   "filters": "yes",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C358",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow; We need role-based access control and faceted navigation.",
+  "expected": {
+   "access": "yes",
+   "filters": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C359",
+  "category": "Mixed",
+  "text": "We need role-based access control and faceted navigation\n• बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "access": "yes",
+   "filters": "yes",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C360",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget.\nWe need role-based access control and faceted navigation.",
+  "expected": {
+   "access": "yes",
+   "filters": "yes",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C361",
+  "category": "Mixed",
+  "text": "Build a shop with a product catalogue. Do not omit the cart. The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "project": "yes",
+   "catalogue": "yes",
+   "cart": "yes",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C362",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031; Build a shop with a product catalogue. Do not omit the cart.",
+  "expected": {
+   "project": "yes",
+   "catalogue": "yes",
+   "cart": "yes",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C363",
+  "category": "Mixed",
+  "text": "Build a shop with a product catalogue. Do not omit the cart\n• Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "project": "yes",
+   "catalogue": "yes",
+   "cart": "yes",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C364",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP.\nBuild a shop with a product catalogue. Do not omit the cart.",
+  "expected": {
+   "project": "yes",
+   "catalogue": "yes",
+   "cart": "yes",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C365",
+  "category": "Mixed",
+  "text": "A simple website with a gallery. Payments nahi chahiye. बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "style": "open",
+   "project": "yes",
+   "gallery": "yes",
+   "payments": "no",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C366",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget; A simple website with a gallery. Payments nahi chahiye.",
+  "expected": {
+   "style": "open",
+   "project": "yes",
+   "gallery": "yes",
+   "payments": "no",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C367",
+  "category": "Mixed",
+  "text": "A simple website with a gallery. Payments nahi chahiye\n• Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "style": "open",
+   "project": "yes",
+   "gallery": "yes",
+   "payments": "no",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C368",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000.\nA simple website with a gallery. Payments nahi chahiye.",
+  "expected": {
+   "style": "open",
+   "project": "yes",
+   "gallery": "yes",
+   "payments": "no",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C369",
+  "category": "Mixed",
+  "text": "Use a blog or a newsletter, whichever costs less. Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "newsletter": "open",
+   "blog": "open",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C370",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP; Use a blog or a newsletter, whichever costs less.",
+  "expected": {
+   "newsletter": "open",
+   "blog": "open",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C371",
+  "category": "Mixed",
+  "text": "Use a blog or a newsletter, whichever costs less\n• The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "newsletter": "open",
+   "blog": "open",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C372",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due.\nUse a blog or a newsletter, whichever costs less.",
+  "expected": {
+   "newsletter": "open",
+   "blog": "open",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C373",
+  "category": "Mixed",
+  "text": "A blog is required but a gallery is forbidden. Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "blog": "yes",
+   "gallery": "no",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C374",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000; A blog is required but a gallery is forbidden.",
+  "expected": {
+   "blog": "yes",
+   "gallery": "no",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C375",
+  "category": "Mixed",
+  "text": "A blog is required but a gallery is forbidden\n• Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "blog": "yes",
+   "gallery": "no",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C376",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow.\nA blog is required but a gallery is forbidden.",
+  "expected": {
+   "blog": "yes",
+   "gallery": "no",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C377",
+  "category": "Mixed",
+  "text": "An admin dashboard is required. The legacy platform had a gallery. The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "admin": "yes",
+   "gallery": "absent",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C378",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due; An admin dashboard is required. The legacy platform had a gallery.",
+  "expected": {
+   "admin": "yes",
+   "gallery": "absent",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C379",
+  "category": "Mixed",
+  "text": "An admin dashboard is required. The legacy platform had a gallery\n• The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "admin": "yes",
+   "gallery": "absent",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C380",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031.\nAn admin dashboard is required. The legacy platform had a gallery.",
+  "expected": {
+   "admin": "yes",
+   "gallery": "absent",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C381",
+  "category": "Mixed",
+  "text": "Build a mobile app and a website. Maybe add live chat. Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "project": "yes",
+   "project_website": "yes",
+   "chat": "open",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C382",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow; Build a mobile app and a website. Maybe add live chat.",
+  "expected": {
+   "project": "yes",
+   "project_website": "yes",
+   "chat": "open",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C383",
+  "category": "Mixed",
+  "text": "Build a mobile app and a website. Maybe add live chat\n• बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "project": "yes",
+   "project_website": "yes",
+   "chat": "open",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C384",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget.\nBuild a mobile app and a website. Maybe add live chat.",
+  "expected": {
+   "project": "yes",
+   "project_website": "yes",
+   "chat": "open",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C385",
+  "category": "Mixed",
+  "text": "📷 We supply photos. You supply the copy. No gallery. The maximum budget is ₹1.4 lakh. Launch tomorrow.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "gallery": "no",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C386",
+  "category": "Mixed",
+  "text": "बजट दो लाख रुपये है। Launch on 1 April 2031; 📷 We supply photos. You supply the copy. No gallery.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "gallery": "no",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C387",
+  "category": "Mixed",
+  "text": "📷 We supply photos. You supply the copy. No gallery\n• Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "gallery": "no",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C388",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP.\n📷 We supply photos. You supply the copy. No gallery.",
+  "expected": {
+   "photos": "confirmed",
+   "copy": "confirmed",
+   "gallery": "no",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C389",
+  "category": "Mixed",
+  "text": "A blog is a must. No blog. A blog is non-negotiable. बजट दो लाख रुपये है। Launch on 1 April 2031.",
+  "expected": {
+   "blog": "conflict",
+   "budget": "=₹2,00,000",
+   "timing": "=1 April 2031"
+  }
+ },
+ {
+  "id": "C390",
+  "category": "Mixed",
+  "text": "Deadline 2031-05-10. We have not settled the budget; A blog is a must. No blog. A blog is non-negotiable.",
+  "expected": {
+   "blog": "conflict",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C391",
+  "category": "Mixed",
+  "text": "A blog is a must. No blog. A blog is non-negotiable\n• Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "blog": "conflict",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C392",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000.\nA blog is a must. No blog. A blog is non-negotiable.",
+  "expected": {
+   "blog": "conflict",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C393",
+  "category": "Mixed",
+  "text": "Add the contact form and leave out the newsletter. Deadline 2031-05-10. We have not settled the budget.",
+  "expected": {
+   "form": "yes",
+   "newsletter": "no",
+   "timing": "=2031-05-10",
+   "budget": "unsettled"
+  }
+ },
+ {
+  "id": "C394",
+  "category": "Mixed",
+  "text": "Budget one lakh ten thousand rupees. Go live ASAP; Add the contact form and leave out the newsletter.",
+  "expected": {
+   "form": "yes",
+   "newsletter": "no",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C395",
+  "category": "Mixed",
+  "text": "Add the contact form and leave out the newsletter\n• The deadline is 2029-02-29. We can spend ₹85,000.",
+  "expected": {
+   "form": "yes",
+   "newsletter": "no",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C396",
+  "category": "Mixed",
+  "text": "Launch 2 April 2032. A deposit of ₹650 is due.\nAdd the contact form and leave out the newsletter.",
+  "expected": {
+   "form": "yes",
+   "newsletter": "no",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C397",
+  "category": "Mixed",
+  "text": "We need a booking system. Done when a guest receives confirmation. Budget one lakh ten thousand rupees. Go live ASAP.",
+  "expected": {
+   "booking": "yes",
+   "approval": "confirmed",
+   "budget": "=₹1,10,000",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C398",
+  "category": "Mixed",
+  "text": "The deadline is 2029-02-29. We can spend ₹85,000; We need a booking system. Done when a guest receives confirmation.",
+  "expected": {
+   "booking": "yes",
+   "approval": "confirmed",
+   "timing": "open",
+   "budget": "=₹85,000"
+  }
+ },
+ {
+  "id": "C399",
+  "category": "Mixed",
+  "text": "We need a booking system. Done when a guest receives confirmation\n• Launch 2 April 2032. A deposit of ₹650 is due.",
+  "expected": {
+   "booking": "yes",
+   "approval": "confirmed",
+   "timing": "=2 April 2032",
+   "budget": "missing"
+  }
+ },
+ {
+  "id": "C400",
+  "category": "Mixed",
+  "text": "The maximum budget is ₹1.4 lakh. Launch tomorrow.\nWe need a booking system. Done when a guest receives confirmation.",
+  "expected": {
+   "booking": "yes",
+   "approval": "confirmed",
+   "budget": "=maximum budget is ₹1.4 lakh",
+   "timing": "open"
+  }
+ },
+ {
+  "id": "C401",
+  "category": "Holdout",
+  "text": "The directors have put the photo gallery on the back burner. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "gallery": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C402",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The directors have put the contact form on the back burner.",
+  "expected": {
+   "form": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C403",
+  "category": "Holdout",
+  "text": "The directors have put the shopping cart on the back burner\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "cart": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C404",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe directors have put the checkout on the back burner.",
+  "expected": {
+   "checkout": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C405",
+  "category": "Holdout",
+  "text": "The booking system was floated as an idea at the workshop. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "booking": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C406",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About; The blog was floated as an idea at the workshop.",
+  "expected": {
+   "blog": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C407",
+  "category": "Holdout",
+  "text": "The customer login was floated as an idea at the workshop\n• Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "login": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C408",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments.\nThe SEO was floated as an idea at the workshop.",
+  "expected": {
+   "seo": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C409",
+  "category": "Holdout",
+  "text": "Our sponsor insists on the newsletter for launch. Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "newsletter": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C410",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments; Our sponsor insists on the live chat for launch.",
+  "expected": {
+   "chat": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C411",
+  "category": "Holdout",
+  "text": "Our sponsor insists on the location map for launch\n• A sleek website is required. Do not include online payments.",
+  "expected": {
+   "map": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C412",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.\nOur sponsor insists on the search bar for launch.",
+  "expected": {
+   "search": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C413",
+  "category": "Holdout",
+  "text": "We are torn about including the contact form. Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "form": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C414",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments; We are torn about including the shopping cart.",
+  "expected": {
+   "cart": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C415",
+  "category": "Holdout",
+  "text": "We are torn about including the checkout\n• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "checkout": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C416",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About.\nWe are torn about including the gift wrapping selector.",
+  "expected": {
+   "gift": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C417",
+  "category": "Holdout",
+  "text": "The blog is contingent upon finance signing off. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "blog": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C418",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The customer login is contingent upon finance signing off.",
+  "expected": {
+   "login": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C419",
+  "category": "Holdout",
+  "text": "The SEO is contingent upon finance signing off\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "seo": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C420",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe admin dashboard is contingent upon finance signing off.",
+  "expected": {
+   "admin": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C421",
+  "category": "Holdout",
+  "text": "The live chat is definitely part of the first delivery. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "chat": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C422",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About; The location map is definitely part of the first delivery.",
+  "expected": {
+   "map": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C423",
+  "category": "Holdout",
+  "text": "The search bar is definitely part of the first delivery\n• Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "search": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C424",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments.\nThe product catalogue is definitely part of the first delivery.",
+  "expected": {
+   "catalogue": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C425",
+  "category": "Holdout",
+  "text": "The shopping cart is in abeyance until the next vote. Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "cart": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C426",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments; The checkout is in abeyance until the next vote.",
+  "expected": {
+   "checkout": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C427",
+  "category": "Holdout",
+  "text": "The gift wrapping selector is in abeyance until the next vote\n• A sleek website is required. Do not include online payments.",
+  "expected": {
+   "gift": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C428",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.\nThe photo gallery is in abeyance until the next vote.",
+  "expected": {
+   "gallery": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C429",
+  "category": "Holdout",
+  "text": "Our steering group has yet to greenlight the customer login. Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "login": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C430",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments; Our steering group has yet to greenlight the SEO.",
+  "expected": {
+   "seo": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C431",
+  "category": "Holdout",
+  "text": "Our steering group has yet to greenlight the admin dashboard\n• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "admin": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C432",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About.\nOur steering group has yet to greenlight the booking system.",
+  "expected": {
+   "booking": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C433",
+  "category": "Holdout",
+  "text": "The location map is vital for opening day. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "map": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C434",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The search bar is vital for opening day.",
+  "expected": {
+   "search": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C435",
+  "category": "Holdout",
+  "text": "The product catalogue is vital for opening day\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "catalogue": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C436",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe newsletter is vital for opening day.",
+  "expected": {
+   "newsletter": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C437",
+  "category": "Holdout",
+  "text": "The checkout is on our wish list. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "checkout": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C438",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About; The gift wrapping selector is on our wish list.",
+  "expected": {
+   "gift": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C439",
+  "category": "Holdout",
+  "text": "The photo gallery is on our wish list\n• Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "gallery": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C440",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments.\nThe contact form is on our wish list.",
+  "expected": {
+   "form": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C441",
+  "category": "Holdout",
+  "text": "There is no appetite for the SEO. Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "seo": "hold",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C442",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments; There is no appetite for the admin dashboard.",
+  "expected": {
+   "admin": "hold",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C443",
+  "category": "Holdout",
+  "text": "There is no appetite for the booking system\n• A sleek website is required. Do not include online payments.",
+  "expected": {
+   "booking": "hold",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C444",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.\nThere is no appetite for the blog.",
+  "expected": {
+   "blog": "hold",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C445",
+  "category": "Holdout",
+  "text": "Please make sure the search bar is included in version one. Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "search": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C446",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments; Please make sure the product catalogue is included in version one.",
+  "expected": {
+   "catalogue": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C447",
+  "category": "Holdout",
+  "text": "Please make sure the newsletter is included in version one\n• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "newsletter": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C448",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About.\nPlease make sure the live chat is included in version one.",
+  "expected": {
+   "chat": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C449",
+  "category": "Holdout",
+  "text": "The gift wrapping selector remains a point of contention. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "gift": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C450",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The photo gallery remains a point of contention.",
+  "expected": {
+   "gallery": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C451",
+  "category": "Holdout",
+  "text": "The contact form remains a point of contention\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "form": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C452",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe shopping cart remains a point of contention.",
+  "expected": {
+   "cart": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C453",
+  "category": "Holdout",
+  "text": "The admin dashboard has been explicitly left out. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "admin": "no",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C454",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About; The booking system has been explicitly left out.",
+  "expected": {
+   "booking": "no",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C455",
+  "category": "Holdout",
+  "text": "The blog has been explicitly left out\n• Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "blog": "no",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C456",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments.\nThe customer login has been explicitly left out.",
+  "expected": {
+   "login": "no",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C457",
+  "category": "Holdout",
+  "text": "The owners are still pondering the product catalogue. Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "catalogue": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C458",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments; The owners are still pondering the newsletter.",
+  "expected": {
+   "newsletter": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C459",
+  "category": "Holdout",
+  "text": "The owners are still pondering the live chat\n• A sleek website is required. Do not include online payments.",
+  "expected": {
+   "chat": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C460",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.\nThe owners are still pondering the location map.",
+  "expected": {
+   "map": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C461",
+  "category": "Holdout",
+  "text": "The photo gallery will be revisited after the launch. Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "gallery": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C462",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments; The contact form will be revisited after the launch.",
+  "expected": {
+   "form": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C463",
+  "category": "Holdout",
+  "text": "The shopping cart will be revisited after the launch\n• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "cart": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C464",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About.\nThe checkout will be revisited after the launch.",
+  "expected": {
+   "checkout": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C465",
+  "category": "Holdout",
+  "text": "The booking system was unanimously approved this morning. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "booking": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C466",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The blog was unanimously approved this morning.",
+  "expected": {
+   "blog": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C467",
+  "category": "Holdout",
+  "text": "The customer login was unanimously approved this morning\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "login": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C468",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe SEO was unanimously approved this morning.",
+  "expected": {
+   "seo": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C469",
+  "category": "Holdout",
+  "text": "Our committee is leaning towards the newsletter. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "newsletter": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C470",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About; Our committee is leaning towards the live chat.",
+  "expected": {
+   "chat": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C471",
+  "category": "Holdout",
+  "text": "Our committee is leaning towards the location map\n• Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "map": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C472",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments.\nOur committee is leaning towards the search bar.",
+  "expected": {
+   "search": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C473",
+  "category": "Holdout",
+  "text": "We are open to a contact form if time allows. Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "form": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C474",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments; We are open to a shopping cart if time allows.",
+  "expected": {
+   "cart": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C475",
+  "category": "Holdout",
+  "text": "We are open to a checkout if time allows\n• A sleek website is required. Do not include online payments.",
+  "expected": {
+   "checkout": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C476",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.\nWe are open to a gift wrapping selector if time allows.",
+  "expected": {
+   "gift": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C477",
+  "category": "Holdout",
+  "text": "We depend on the blog for the initial rollout. Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "blog": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C478",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments; We depend on the customer login for the initial rollout.",
+  "expected": {
+   "login": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C479",
+  "category": "Holdout",
+  "text": "We depend on the SEO for the initial rollout\n• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "seo": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C480",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About.\nWe depend on the admin dashboard for the initial rollout.",
+  "expected": {
+   "admin": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C481",
+  "category": "Holdout",
+  "text": "The live chat is awaiting a final verdict. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "chat": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C482",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The location map is awaiting a final verdict.",
+  "expected": {
+   "map": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C483",
+  "category": "Holdout",
+  "text": "The search bar is awaiting a final verdict\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "search": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C484",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe product catalogue is awaiting a final verdict.",
+  "expected": {
+   "catalogue": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C485",
+  "category": "Holdout",
+  "text": "The board is split on the shopping cart. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "cart": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C486",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About; The board is split on the checkout.",
+  "expected": {
+   "checkout": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C487",
+  "category": "Holdout",
+  "text": "The board is split on the gift wrapping selector\n• Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "gift": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C488",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments.\nThe board is split on the photo gallery.",
+  "expected": {
+   "gallery": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C489",
+  "category": "Holdout",
+  "text": "The customer login is merely a proposal at present. Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "login": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C490",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments; The SEO is merely a proposal at present.",
+  "expected": {
+   "seo": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C491",
+  "category": "Holdout",
+  "text": "The admin dashboard is merely a proposal at present\n• A sleek website is required. Do not include online payments.",
+  "expected": {
+   "admin": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C492",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.\nThe booking system is merely a proposal at present.",
+  "expected": {
+   "booking": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C493",
+  "category": "Holdout",
+  "text": "The location map is critical for this delivery. Budget ₹1,25,500. We need a digital menu. No online payments.",
+  "expected": {
+   "map": "yes",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C494",
+  "category": "Holdout",
+  "text": "A sleek website is required. Do not include online payments; The search bar is critical for this delivery.",
+  "expected": {
+   "search": "yes",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C495",
+  "category": "Holdout",
+  "text": "The product catalogue is critical for this delivery\n• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.",
+  "expected": {
+   "catalogue": "yes",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C496",
+  "category": "Holdout",
+  "text": "Our team will provide the photos. Build five pages: Home, Pricing and About.\nThe newsletter is critical for this delivery.",
+  "expected": {
+   "newsletter": "yes",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C497",
+  "category": "Holdout",
+  "text": "The checkout would be a welcome bonus. A sleek website is required. Do not include online payments.",
+  "expected": {
+   "checkout": "open",
+   "style": "open",
+   "project": "yes",
+   "payments": "no"
+  }
+ },
+ {
+  "id": "C498",
+  "category": "Holdout",
+  "text": "Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The gift wrapping selector would be a welcome bonus.",
+  "expected": {
+   "gift": "open",
+   "timing": "=14 April 2031",
+   "budget": "=₹1,45,000"
+  }
+ },
+ {
+  "id": "C499",
+  "category": "Holdout",
+  "text": "The photo gallery would be a welcome bonus\n• Our team will provide the photos. Build five pages: Home, Pricing and About.",
+  "expected": {
+   "gallery": "open",
+   "photos": "confirmed",
+   "pages": "conflict"
+  }
+ },
+ {
+  "id": "C500",
+  "category": "Holdout",
+  "text": "Budget ₹1,25,500. We need a digital menu. No online payments.\nThe contact form would be a welcome bonus.",
+  "expected": {
+   "form": "open",
+   "budget": "=₹1,25,500",
+   "menu": "yes",
+   "payments": "no"
+  }
+ }
+]

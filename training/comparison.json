@@ -1,0 +1,702 @@
+[
+ {
+  "id": "E001",
+  "label": "review",
+  "phrase": "The regional directors still have mixed feelings about the item",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E002",
+  "label": "clear",
+  "phrase": "The regional directors insist the item ships at opening",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E003",
+  "label": "review",
+  "phrase": "We're pricing the item before giving anyone the go ahead",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E004",
+  "label": "clear",
+  "phrase": "I've paid for the item as part of this build",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E005",
+  "label": "review",
+  "phrase": "Treat the item as a talking point for Monday",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E006",
+  "label": "clear",
+  "phrase": "Treat the item as a firm deliverable for Monday",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E007",
+  "label": "review",
+  "phrase": "The item is sitting in the parking lot for now",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E008",
+  "label": "clear",
+  "phrase": "The item is in the scope we signed last night",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E009",
+  "label": "review",
+  "phrase": "Our editor wants to know what an item would cost",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E010",
+  "label": "clear",
+  "phrase": "Our editor expects the item to work by press day",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E011",
+  "label": "review",
+  "phrase": "It's too early to promise the item to our members",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E012",
+  "label": "clear",
+  "phrase": "We promised our members the item on day one",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E013",
+  "label": "review",
+  "phrase": "Whether we do the item depends on the donation drive",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E014",
+  "label": "clear",
+  "phrase": "Your first delivery has to include the item",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E015",
+  "label": "review",
+  "phrase": "Could we price the item separately before we decide?",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E016",
+  "label": "clear",
+  "phrase": "Please give all visitors access to the item",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E017",
+  "label": "review",
+  "phrase": "My business partner is still on the fence about the item",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E018",
+  "label": "clear",
+  "phrase": "My business partner gave the item the go ahead",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E019",
+  "label": "review",
+  "phrase": "The board struck the item from this month's release",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E020",
+  "label": "clear",
+  "phrase": "The board reinstated the item for this release",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E021",
+  "label": "review",
+  "phrase": "The item is still a grey area in our brief",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E022",
+  "label": "clear",
+  "phrase": "The item is fixed in the final specification",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E023",
+  "label": "review",
+  "phrase": "Put a pin in the item while we check the budget",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E024",
+  "label": "clear",
+  "phrase": "Put the item in the release going out this week",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E025",
+  "label": "review",
+  "phrase": "The item got a mention in the workshop",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E026",
+  "label": "clear",
+  "phrase": "The item got the green light in the workshop",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E027",
+  "label": "review",
+  "phrase": "It would be great to have the item someday",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E028",
+  "label": "clear",
+  "phrase": "It is essential that we have the item ready",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E029",
+  "label": "review",
+  "phrase": "I'm waiting for the trustees to clear the item",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E030",
+  "label": "clear",
+  "phrase": "The trustees have officially cleared the item for delivery",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E031",
+  "label": "review",
+  "phrase": "For our studio the item is a wish rather than a commitment",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E032",
+  "label": "clear",
+  "phrase": "For our studio the item is a launch requirement",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E033",
+  "label": "review",
+  "phrase": "We have no firm decision about the item",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E034",
+  "label": "clear",
+  "phrase": "We have a binding agreement covering the item",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E035",
+  "label": "review",
+  "phrase": "The item could work if our grant comes through",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E036",
+  "label": "clear",
+  "phrase": "Build the item for the grant recipients",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E037",
+  "label": "review",
+  "phrase": "Our finance team is running the numbers on the item",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E038",
+  "label": "clear",
+  "phrase": "Our finance team signed off the item this afternoon",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E039",
+  "label": "review",
+  "phrase": "There is a chance we will ask for an item",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E040",
+  "label": "clear",
+  "phrase": "We are asking you to implement the item this sprint",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E041",
+  "label": "review",
+  "phrase": "The item can slide into a later milestone",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E042",
+  "label": "clear",
+  "phrase": "The item is due with the other launch features",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E043",
+  "label": "review",
+  "phrase": "The item slipped off the first delivery schedule",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E044",
+  "label": "clear",
+  "phrase": "The item made the cut for delivery on Friday",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E045",
+  "label": "review",
+  "phrase": "We should check demand before commissioning the item",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E046",
+  "label": "clear",
+  "phrase": "The client commissioned the item for returning users",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E047",
+  "label": "review",
+  "phrase": "There is still debate around the item",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E048",
+  "label": "clear",
+  "phrase": "Our debate is over and the item is approved",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E049",
+  "label": "review",
+  "phrase": "Pricing for the item is all we need today",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E050",
+  "label": "clear",
+  "phrase": "What we need today is a functioning item",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E051",
+  "label": "review",
+  "phrase": "Defer the item until the new quarter starts",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E052",
+  "label": "clear",
+  "phrase": "Deliver the item before the new quarter starts",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E053",
+  "label": "review",
+  "phrase": "Leave the item as a suggestion in the mockup",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E054",
+  "label": "clear",
+  "phrase": "The mockup was approved including the item",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E055",
+  "label": "review",
+  "phrase": "We have put the item aside until the next planning cycle",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E056",
+  "label": "clear",
+  "phrase": "We assigned you the item in this planning cycle",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E057",
+  "label": "review",
+  "phrase": "The item hasn't been cleared by procurement",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E058",
+  "label": "clear",
+  "phrase": "Procurement has authorised work on the item",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E059",
+  "label": "review",
+  "phrase": "Our owner is still mulling over the item",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E060",
+  "label": "clear",
+  "phrase": "Our owner has explicitly requested the item",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E061",
+  "label": "review",
+  "phrase": "The item is a backup plan in case of delays",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E062",
+  "label": "clear",
+  "phrase": "The item is a prerequisite for handover",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E063",
+  "label": "review",
+  "phrase": "I would like to discuss adding the item with my team",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E064",
+  "label": "clear",
+  "phrase": "I would like you to add the item for my team",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E065",
+  "label": "review",
+  "phrase": "Could the item wait until our next fundraiser?",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E066",
+  "label": "clear",
+  "phrase": "The item must be ready for the fundraiser",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E067",
+  "label": "review",
+  "phrase": "The item is still up in the air after our call",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E068",
+  "label": "clear",
+  "phrase": "The item was agreed during our call",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E069",
+  "label": "review",
+  "phrase": "One of our volunteers suggested an item",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E070",
+  "label": "clear",
+  "phrase": "The volunteers need the item on the final build",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E071",
+  "label": "review",
+  "phrase": "The item remains subject to the landlord's consent",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E072",
+  "label": "clear",
+  "phrase": "The landlord insists that the item be included",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E073",
+  "label": "review",
+  "phrase": "We are testing the waters with the item",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E074",
+  "label": "clear",
+  "phrase": "We are going ahead with the item for all users",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E075",
+  "label": "review",
+  "phrase": "Someone floated adding the item at yesterday's meeting",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E076",
+  "label": "clear",
+  "phrase": "The client approved adding the item in yesterday's meeting",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E077",
+  "label": "review",
+  "phrase": "Let's keep the item on our wish list for now",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E078",
+  "label": "clear",
+  "phrase": "Let's make the item part of this delivery",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E079",
+  "label": "review",
+  "phrase": "The item needs one more vote before we commit",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E080",
+  "label": "clear",
+  "phrase": "The committee voted to include the item in this build",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E081",
+  "label": "review",
+  "phrase": "Item ka approval abhi baaki hai",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E082",
+  "label": "clear",
+  "phrase": "Item zaroor lagana hai launch par",
+  "feature": "newsletter",
+  "field": "newsletter"
+ },
+ {
+  "id": "E083",
+  "label": "review",
+  "phrase": "Item ke liye pehle owner se poochna padega",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E084",
+  "label": "clear",
+  "phrase": "Owner ne item ke liye haan kar di hai",
+  "feature": "gallery",
+  "field": "gallery"
+ },
+ {
+  "id": "E085",
+  "label": "review",
+  "phrase": "Item ka decision kal hoga",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E086",
+  "label": "clear",
+  "phrase": "Item aaj hi add kar do",
+  "feature": "contact form",
+  "field": "form"
+ },
+ {
+  "id": "E087",
+  "label": "review",
+  "phrase": "Abhi item sirf ek idea hai",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E088",
+  "label": "clear",
+  "phrase": "Abhi item banana zaroori hai",
+  "feature": "shopping cart",
+  "field": "cart"
+ },
+ {
+  "id": "E089",
+  "label": "review",
+  "phrase": "Item ka kharcha batao pehle",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E090",
+  "label": "clear",
+  "phrase": "Item ka kaam shuru kar do",
+  "feature": "blog",
+  "field": "blog"
+ },
+ {
+  "id": "E091",
+  "label": "review",
+  "phrase": "The item is still being assessed by our legal adviser",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E092",
+  "label": "clear",
+  "phrase": "The item is an agreed legal requirement",
+  "feature": "booking system",
+  "field": "booking"
+ },
+ {
+  "id": "E093",
+  "label": "review",
+  "phrase": "Our intention is to explore the item in a prototype",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E094",
+  "label": "clear",
+  "phrase": "Include the item in the working prototype",
+  "feature": "live chat",
+  "field": "chat"
+ },
+ {
+  "id": "E095",
+  "label": "review",
+  "phrase": "I'm tempted by an item but need time to think",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E096",
+  "label": "clear",
+  "phrase": "I need the item connected to the rest of the product",
+  "feature": "admin dashboard",
+  "field": "admin"
+ },
+ {
+  "id": "E097",
+  "label": "review",
+  "phrase": "Our draft mentions an item as an option",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E098",
+  "label": "clear",
+  "phrase": "Our final order specifically lists the item",
+  "feature": "customer login",
+  "field": "login"
+ },
+ {
+  "id": "E099",
+  "label": "review",
+  "phrase": "We have not committed any resources to the item",
+  "feature": "payment gateway",
+  "field": "payments"
+ },
+ {
+  "id": "E100",
+  "label": "clear",
+  "phrase": "We have committed resources to building the item",
+  "feature": "payment gateway",
+  "field": "payments"
+ }
+]

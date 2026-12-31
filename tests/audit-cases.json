@@ -1,0 +1,362 @@
+[
+  {
+    "id": "T01",
+    "group": "Scope",
+    "input": "No online payments.",
+    "expected": "Keep payments off the checklist."
+  },
+  {
+    "id": "T02",
+    "group": "Scope",
+    "input": "A gallery is not required.",
+    "expected": "Do not schedule a gallery."
+  },
+  {
+    "id": "T03",
+    "group": "Scope",
+    "input": "The gallery is out of scope.",
+    "expected": "Do not schedule a gallery."
+  },
+  {
+    "id": "T04",
+    "group": "Scope",
+    "input": "A gallery is beyond the remit of this engagement.",
+    "expected": "Do not schedule a gallery."
+  },
+  {
+    "id": "T05",
+    "group": "Scope",
+    "input": "Please refrain from implementing online payments.",
+    "expected": "Do not schedule payments."
+  },
+  {
+    "id": "T06",
+    "group": "Scope",
+    "input": "We can dispense with the blog.",
+    "expected": "Do not schedule a blog."
+  },
+  {
+    "id": "T07",
+    "group": "Scope",
+    "input": "The checkout is expressly prohibited.",
+    "expected": "Do not schedule checkout."
+  },
+  {
+    "id": "T08",
+    "group": "Scope",
+    "input": "Add a gallery. No gallery.",
+    "expected": "Show a conflict. Omit gallery tasks."
+  },
+  {
+    "id": "T09",
+    "group": "Scope",
+    "input": "Add a gallery. A gallery is expressly forbidden.",
+    "expected": "Flag the disagreement and omit gallery tasks."
+  },
+  {
+    "id": "T10",
+    "group": "Scope",
+    "input": "Include a gallery only if the sponsor approves.",
+    "expected": "Keep gallery conditional."
+  },
+  {
+    "id": "T11",
+    "group": "Scope",
+    "input": "The blog is contingent upon board approval.",
+    "expected": "Keep the blog open."
+  },
+  {
+    "id": "T12",
+    "group": "Scope",
+    "input": "Add a blog and maybe a gallery.",
+    "expected": "Confirm the blog only."
+  },
+  {
+    "id": "T13",
+    "group": "Scope",
+    "input": "A gallery is indispensable.",
+    "expected": "Include the gallery."
+  },
+  {
+    "id": "T14",
+    "group": "Scope",
+    "input": "Under no circumstances omit the contact form.",
+    "expected": "Include the contact form."
+  },
+  {
+    "id": "T15",
+    "group": "Scope",
+    "input": "Our previous website had a blog.",
+    "expected": "Do not create new tasks from history."
+  },
+  {
+    "id": "T16",
+    "group": "Scope",
+    "input": "We already have a website. Add a contact form.",
+    "expected": "Only add the form."
+  },
+  {
+    "id": "T17",
+    "group": "Scope",
+    "input": "Customers must be able to check out without a login.",
+    "expected": "Include checkout and exclude mandatory login."
+  },
+  {
+    "id": "T18",
+    "group": "Scope",
+    "input": "Add a gallery or a blog, whichever costs less.",
+    "expected": "Ask which option to include. Do not schedule both."
+  },
+  {
+    "id": "T19",
+    "group": "Language",
+    "input": "Build a modern website quickly.",
+    "expected": "Only the site is confirmed. Flag style and timing."
+  },
+  {
+    "id": "T20",
+    "group": "Language",
+    "input": "Build a sophisticated, understated website.",
+    "expected": "Flag ambiguous design language for review."
+  },
+  {
+    "id": "T21",
+    "group": "Language",
+    "input": "Build a website with an intuitive, frictionless onboarding experience.",
+    "expected": "Preserve the onboarding request or ask about it."
+  },
+  {
+    "id": "T22",
+    "group": "Language",
+    "input": "Build a website with faceted navigation and multilingual localisation.",
+    "expected": "Surface both feature requests for review."
+  },
+  {
+    "id": "T23",
+    "group": "Language",
+    "input": "Create a web portal with role-based access control.",
+    "expected": "Recognise the request or flag the unfamiliar wording."
+  },
+  {
+    "id": "T24",
+    "group": "Language",
+    "input": "Build a website with a booking system.",
+    "expected": "Confirm booking. Ask how it should work."
+  },
+  {
+    "id": "T25",
+    "group": "Language",
+    "input": "Build a website that lets diners reserve a table.",
+    "expected": "Preserve or clarify the reservation feature."
+  },
+  {
+    "id": "T26",
+    "group": "Language",
+    "input": "Build a WCAG 2.2 AA compliant website.",
+    "expected": "Retain the accessibility requirement or flag it."
+  },
+  {
+    "id": "T27",
+    "group": "Language",
+    "input": "Build a website that loads within two seconds on 4G.",
+    "expected": "Retain or flag the performance requirement."
+  },
+  {
+    "id": "T28",
+    "group": "Language",
+    "input": "Build a website with a contcat form.",
+    "expected": "Flag the misspelling or recognise a contact form."
+  },
+  {
+    "id": "T29",
+    "group": "Language",
+    "input": "Website banana hai, online payments bilkul nahi chahiye.",
+    "expected": "Do not add online payments. Mixed Hindi and English."
+  },
+  {
+    "id": "T30",
+    "group": "Language",
+    "input": "Build a website. इसे शुक्रवार तक पूरा करना है।",
+    "expected": "Flag the unrecognised Hindi clause instead of inventing a date."
+  },
+  {
+    "id": "T31",
+    "group": "Money",
+    "input": "Budget up to ₹25,000.",
+    "expected": "Preserve the ceiling."
+  },
+  {
+    "id": "T32",
+    "group": "Money",
+    "input": "Our budget is ₹1.5 lakh.",
+    "expected": "Retain the lakh multiplier."
+  },
+  {
+    "id": "T33",
+    "group": "Money",
+    "input": "Our budget is ₹2 crore.",
+    "expected": "Retain the crore multiplier or ask."
+  },
+  {
+    "id": "T34",
+    "group": "Money",
+    "input": "Our budget is ₹50 thousand.",
+    "expected": "Retain the thousand multiplier or ask."
+  },
+  {
+    "id": "T35",
+    "group": "Money",
+    "input": "Budget is ₹25,000 to ₹40,000.",
+    "expected": "Keep the range. Do not label it contradictory."
+  },
+  {
+    "id": "T36",
+    "group": "Money",
+    "input": "Budget is ₹25,000. Budget is ₹40,000.",
+    "expected": "Show a real conflict."
+  },
+  {
+    "id": "T37",
+    "group": "Money",
+    "input": "Tickets cost ₹499 each.",
+    "expected": "Do not assign ticket price to the project budget."
+  },
+  {
+    "id": "T38",
+    "group": "Money",
+    "input": "We paid ₹25,000 for our previous website.",
+    "expected": "Do not confirm a new project budget."
+  },
+  {
+    "id": "T39",
+    "group": "Money",
+    "input": "The budget must not exceed ₹80,000.",
+    "expected": "Keep the cap or ask for clarification."
+  },
+  {
+    "id": "T40",
+    "group": "Money",
+    "input": "Budget ₹1,250.50.",
+    "expected": "Keep the decimal amount."
+  },
+  {
+    "id": "T41",
+    "group": "Dates",
+    "input": "Launch by 15 May 2027.",
+    "expected": "Confirm the date."
+  },
+  {
+    "id": "T42",
+    "group": "Dates",
+    "input": "Launch by 31 February 2027.",
+    "expected": "Reject or flag the impossible date."
+  },
+  {
+    "id": "T43",
+    "group": "Dates",
+    "input": "Launch by 2027-02-29.",
+    "expected": "Reject or flag this non-leap date."
+  },
+  {
+    "id": "T44",
+    "group": "Dates",
+    "input": "Launch by 03/04/2027.",
+    "expected": "Flag date ambiguity or request clarification."
+  },
+  {
+    "id": "T45",
+    "group": "Dates",
+    "input": "Launch by 15 May 2027. That is 2027-05-15.",
+    "expected": "Do not flag different dates when they are the same."
+  },
+  {
+    "id": "T46",
+    "group": "Dates",
+    "input": "Launch by 15 May 2027. Launch by 2027-05-15.",
+    "expected": "Do not flag a conflict for equivalent dates."
+  },
+  {
+    "id": "T47",
+    "group": "Dates",
+    "input": "Launch by 15 May 2027. Launch by 21 June 2027.",
+    "expected": "Flag the contradictory deadlines."
+  },
+  {
+    "id": "T48",
+    "group": "Dates",
+    "input": "The conference is on 17 August 2027.",
+    "expected": "Do not treat the event date as the launch date."
+  },
+  {
+    "id": "T49",
+    "group": "Dates",
+    "input": "Launch no earlier than 15 May 2027.",
+    "expected": "Keep the lower bound, or ask."
+  },
+  {
+    "id": "T50",
+    "group": "Dates",
+    "input": "We need a fast website.",
+    "expected": "Do not map performance to a launch date."
+  },
+  {
+    "id": "T51",
+    "group": "Structure",
+    "input": "We will provide photos and you will build a website with a gallery.",
+    "expected": "Retain photos, website and gallery."
+  },
+  {
+    "id": "T52",
+    "group": "Structure",
+    "input": "Build a website with a gallery. We will provide photos.",
+    "expected": "Retain photos, website and gallery."
+  },
+  {
+    "id": "T53",
+    "group": "Structure",
+    "input": "Build 3 pages: Home, About, Services and Contact.",
+    "expected": "Flag the count/list mismatch."
+  },
+  {
+    "id": "T54",
+    "group": "Structure",
+    "input": "Build 3-5 pages.",
+    "expected": "Preserve the range or ask."
+  },
+  {
+    "id": "T55",
+    "group": "Structure",
+    "input": "Build a website and a mobile app.",
+    "expected": "Preserve both deliverables without a false conflict."
+  },
+  {
+    "id": "T56",
+    "group": "Structure",
+    "input": "Build a website. Include a blog. No payments.",
+    "expected": "Confirm website and blog. Exclude payments."
+  },
+  {
+    "id": "T57",
+    "group": "Structure",
+    "input": "Create a website for our agency.",
+    "expected": "Identify the project."
+  },
+  {
+    "id": "T58",
+    "group": "Structure",
+    "input": "We need you to create a website.",
+    "expected": "Identify the project."
+  },
+  {
+    "id": "T59",
+    "group": "Structure",
+    "input": "We need a contact form. We will supply photos.",
+    "expected": "Keep the feature and the content owner."
+  },
+  {
+    "id": "T60",
+    "group": "Structure",
+    "input": "Add a contact form. Done when the site loads within 2 seconds.",
+    "expected": "Ask about form fields despite a separate performance condition."
+  }
+]

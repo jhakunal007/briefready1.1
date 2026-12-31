@@ -1,0 +1,751 @@
+﻿ID,Group,Fictional request,Expected fields,Previous release,Weights only,First evaluation,Final retest,Previous deviations,First evaluation deviations,Retest deviations
+C001,Scope,We have irrevocably ruled out the photo gallery. Launch no later than 11 August 2032.,gallery no | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C002,Scope,We need it by 29 February 2031; We have irrevocably ruled out the contact form.,form no | timing open,Pass,Pass,Pass,Pass,,,
+C003,Scope,"We have irrevocably ruled out the shopping cart
+• Deadline 2030-11-01. I will supply the photos.",cart no | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C004,Scope,"Go live on 04/06/2030. Budget do lakh rupaye hai.
+We have irrevocably ruled out the checkout.","checkout no | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C005,Scope,Our steering committee put the booking system on ice. We need it by 29 February 2031.,booking open | timing open,Fail,Pass,Pass,Pass,booking unexpected task | booking wanted open got Confirmed yes booking system,,
+C006,Scope,Deadline 2030-11-01. I will supply the photos; Our steering committee put the blog on ice.,blog open | timing =2030-11-01 | photos confirmed,Fail,Pass,Pass,Pass,blog unexpected task | blog wanted open got Confirmed yes blog,,
+C007,Scope,"Our steering committee put the customer login on ice
+• Go live on 04/06/2030. Budget do lakh rupaye hai.","login open | timing open | budget =₹2,00,000",Fail,Pass,Pass,Pass,login unexpected task | login wanted open got Confirmed yes customer login,,
+C008,Scope,"Launch by 8 June 2031. Launch by 1 July 2031.
+Our steering committee put the SEO on ice.",seo open | timing conflict,Fail,Pass,Pass,Pass,seo unexpected task | seo wanted open got Confirmed yes SEO,,
+C009,Scope,"Please refrain from adding the newsletter, even for the pilot. Deadline 2030-11-01. I will supply the photos.",newsletter no | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C010,Scope,"Go live on 04/06/2030. Budget do lakh rupaye hai; Please refrain from adding the live chat, even for the pilot.","chat no | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C011,Scope,"Please refrain from adding the location map, even for the pilot
+• Launch by 8 June 2031. Launch by 1 July 2031.",map no | timing conflict,Pass,Pass,Pass,Pass,,,
+C012,Scope,"Use a simple style. We supply the copy.
+Please refrain from adding the search bar, even for the pilot.",search no | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C013,Scope,Our team has reservations about the contact form. Go live on 04/06/2030. Budget do lakh rupaye hai.,"form open | timing open | budget =₹2,00,000",Fail,Pass,Pass,Pass,booking unexpected task | form unexpected task | form wanted open got Confirmed yes contact form,,
+C014,Scope,Launch by 8 June 2031. Launch by 1 July 2031; Our team has reservations about the shopping cart.,cart open | timing conflict,Fail,Pass,Pass,Pass,booking unexpected task | cart unexpected task | cart wanted open got Confirmed yes shopping cart,,
+C015,Scope,"Our team has reservations about the checkout
+• Use a simple style. We supply the copy.",checkout open | style open | copy confirmed,Fail,Pass,Pass,Pass,booking unexpected task | checkout unexpected task | checkout wanted open got Confirmed yes checkout,,
+C016,Scope,"We can spend up to ₹75,000. No online payments.
+Our team has reservations about the gift wrapping selector.","gift open | budget =up to ₹75,000 | payments no",Fail,Pass,Pass,Pass,booking unexpected task | gift unexpected task | gift wanted open got Confirmed yes gift wrapping selector,,
+C017,Scope,The blog is a non-negotiable requirement. Launch by 8 June 2031. Launch by 1 July 2031.,blog yes | timing conflict,Pass,Pass,Pass,Pass,,,
+C018,Scope,Use a simple style. We supply the copy; The customer login is a non-negotiable requirement.,login yes | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C019,Scope,"The SEO is a non-negotiable requirement
+• We can spend up to ₹75,000. No online payments.","seo yes | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C020,Scope,"We need 5 pages: Home, Support and FAQ.
+The admin dashboard is a non-negotiable requirement.",admin yes | pages conflict,Pass,Pass,Pass,Pass,,,
+C021,Scope,We are still weighing the merits of the live chat. Use a simple style. We supply the copy.,chat open | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C022,Scope,"We can spend up to ₹75,000. No online payments; We are still weighing the merits of the location map.","map open | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C023,Scope,"We are still weighing the merits of the search bar
+• We need 5 pages: Home, Support and FAQ.",search open | pages conflict,Pass,Pass,Pass,Pass,,,
+C024,Scope,"Launch no later than 11 August 2032.
+We are still weighing the merits of the product catalogue.",catalogue open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C025,Scope,"The shopping cart remains in limbo until funding clears. We can spend up to ₹75,000. No online payments.","cart open | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C026,Scope,"We need 5 pages: Home, Support and FAQ; The checkout remains in limbo until funding clears.",checkout open | pages conflict,Pass,Pass,Pass,Pass,,,
+C027,Scope,"The gift wrapping selector remains in limbo until funding clears
+• Launch no later than 11 August 2032.",gift open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C028,Scope,"We need it by 29 February 2031.
+The photo gallery remains in limbo until funding clears.",gallery open | timing open,Pass,Pass,Pass,Pass,,,
+C029,Scope,"The customer login is expressly outside the scope of this agreement. We need 5 pages: Home, Support and FAQ.",login no | pages conflict,Fail,Fail,Pass,Pass,login wanted no got Unclear  customer login,,
+C030,Scope,Launch no later than 11 August 2032; The SEO is expressly outside the scope of this agreement.,seo no | timing =no later than 11 August 2032,Fail,Fail,Pass,Pass,seo wanted no got Unclear  SEO,,
+C031,Scope,"The admin dashboard is expressly outside the scope of this agreement
+• We need it by 29 February 2031.",admin no | timing open,Fail,Fail,Pass,Pass,admin wanted no got Unclear  admin dashboard,,
+C032,Scope,"Deadline 2030-11-01. I will supply the photos.
+The booking system is expressly outside the scope of this agreement.",booking no | timing =2030-11-01 | photos confirmed,Fail,Fail,Pass,Pass,booking wanted no got Unclear  booking system,,
+C033,Scope,The location map is under consideration by finance. Launch no later than 11 August 2032.,map open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C034,Scope,We need it by 29 February 2031; The search bar is under consideration by finance.,search open | timing open,Pass,Pass,Pass,Pass,,,
+C035,Scope,"The product catalogue is under consideration by finance
+• Deadline 2030-11-01. I will supply the photos.",catalogue open | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C036,Scope,"Go live on 04/06/2030. Budget do lakh rupaye hai.
+The newsletter is under consideration by finance.","newsletter open | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C037,Scope,The checkout is compulsory at launch. We need it by 29 February 2031.,checkout yes | timing open,Pass,Pass,Pass,Pass,,,
+C038,Scope,Deadline 2030-11-01. I will supply the photos; The gift wrapping selector is compulsory at launch.,gift yes | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C039,Scope,"The photo gallery is compulsory at launch
+• Go live on 04/06/2030. Budget do lakh rupaye hai.","gallery yes | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C040,Scope,"Launch by 8 June 2031. Launch by 1 July 2031.
+The contact form is compulsory at launch.",form yes | timing conflict,Pass,Pass,Pass,Pass,,,
+C041,Scope,"The SEO would be desirable, funds permitting. Deadline 2030-11-01. I will supply the photos.",seo open | timing =2030-11-01 | photos confirmed,Fail,Pass,Pass,Pass,seo unexpected task | seo wanted open got Confirmed yes SEO,,
+C042,Scope,"Go live on 04/06/2030. Budget do lakh rupaye hai; The admin dashboard would be desirable, funds permitting.","admin open | timing open | budget =₹2,00,000",Fail,Pass,Pass,Pass,admin unexpected task | admin wanted open got Confirmed yes admin dashboard,,
+C043,Scope,"The booking system would be desirable, funds permitting
+• Launch by 8 June 2031. Launch by 1 July 2031.",booking open | timing conflict,Fail,Pass,Pass,Pass,booking unexpected task | booking wanted open got Confirmed yes booking system,,
+C044,Scope,"Use a simple style. We supply the copy.
+The blog would be desirable, funds permitting.",blog open | style open | copy confirmed,Fail,Pass,Pass,Pass,blog unexpected task | blog wanted open got Confirmed yes blog,,
+C045,Scope,We are divided over the search bar. Go live on 04/06/2030. Budget do lakh rupaye hai.,"search open | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C046,Scope,Launch by 8 June 2031. Launch by 1 July 2031; We are divided over the product catalogue.,catalogue open | timing conflict,Pass,Pass,Pass,Pass,,,
+C047,Scope,"We are divided over the newsletter
+• Use a simple style. We supply the copy.",newsletter open | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C048,Scope,"We can spend up to ₹75,000. No online payments.
+We are divided over the live chat.","chat open | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C049,Scope,Please do not forget to include the gift wrapping selector. Launch by 8 June 2031. Launch by 1 July 2031.,gift yes | timing conflict,Pass,Pass,Pass,Pass,,,
+C050,Scope,Use a simple style. We supply the copy; Please do not forget to include the photo gallery.,gallery yes | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C051,Scope,"Please do not forget to include the contact form
+• We can spend up to ₹75,000. No online payments.","form yes | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C052,Scope,"We need 5 pages: Home, Support and FAQ.
+Please do not forget to include the shopping cart.",cart yes | pages conflict,Pass,Pass,Pass,Pass,,,
+C053,Scope,We cannot commit to the admin dashboard at this stage. Use a simple style. We supply the copy.,admin open | style open | copy confirmed,Fail,Fail,Pass,Pass,admin wanted open got Confirmed no Exclude admin dashboard,,
+C054,Scope,"We can spend up to ₹75,000. No online payments; We cannot commit to the booking system at this stage.","booking open | budget =up to ₹75,000 | payments no",Fail,Fail,Pass,Pass,booking wanted open got Confirmed no Exclude booking system,,
+C055,Scope,"We cannot commit to the blog at this stage
+• We need 5 pages: Home, Support and FAQ.",blog open | pages conflict,Fail,Fail,Pass,Pass,blog wanted open got Confirmed no Exclude blog,,
+C056,Scope,"Launch no later than 11 August 2032.
+We cannot commit to the customer login at this stage.",login open | timing =no later than 11 August 2032,Fail,Fail,Pass,Pass,login wanted open got Confirmed no Exclude customer login,,
+C057,Scope,"The product catalogue is contingent on written authorisation. We can spend up to ₹75,000. No online payments.","catalogue open | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C058,Scope,"We need 5 pages: Home, Support and FAQ; The newsletter is contingent on written authorisation.",newsletter open | pages conflict,Pass,Pass,Pass,Pass,,,
+C059,Scope,"The live chat is contingent on written authorisation
+• Launch no later than 11 August 2032.",chat open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C060,Scope,"We need it by 29 February 2031.
+The location map is contingent on written authorisation.",map open | timing open,Pass,Pass,Pass,Pass,,,
+C061,Scope,"The photo gallery has been earmarked for a subsequent release. We need 5 pages: Home, Support and FAQ.",gallery open | pages conflict,Pass,Pass,Pass,Pass,,,
+C062,Scope,Launch no later than 11 August 2032; The contact form has been earmarked for a subsequent release.,form open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C063,Scope,"The shopping cart has been earmarked for a subsequent release
+• We need it by 29 February 2031.",cart open | timing open,Pass,Pass,Pass,Pass,,,
+C064,Scope,"Deadline 2030-11-01. I will supply the photos.
+The checkout has been earmarked for a subsequent release.",checkout open | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C065,Scope,The booking system has been signed off for the first release. Launch no later than 11 August 2032.,booking yes | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C066,Scope,We need it by 29 February 2031; The blog has been signed off for the first release.,blog yes | timing open,Pass,Pass,Pass,Pass,,,
+C067,Scope,"The customer login has been signed off for the first release
+• Deadline 2030-11-01. I will supply the photos.",login yes | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C068,Scope,"Go live on 04/06/2030. Budget do lakh rupaye hai.
+The SEO has been signed off for the first release.","seo yes | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C069,Scope,The committee remains undecided about the newsletter. We need it by 29 February 2031.,newsletter open | timing open,Pass,Pass,Pass,Pass,,,
+C070,Scope,Deadline 2030-11-01. I will supply the photos; The committee remains undecided about the live chat.,chat open | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C071,Scope,"The committee remains undecided about the location map
+• Go live on 04/06/2030. Budget do lakh rupaye hai.","map open | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C072,Scope,"Launch by 8 June 2031. Launch by 1 July 2031.
+The committee remains undecided about the search bar.",search open | timing conflict,Pass,Pass,Pass,Pass,,,
+C073,Scope,The contact form is a stretch goal for the pilot. Deadline 2030-11-01. I will supply the photos.,form open | timing =2030-11-01 | photos confirmed,Fail,Pass,Pass,Pass,form unexpected task | form wanted open got Confirmed yes contact form,,
+C074,Scope,Go live on 04/06/2030. Budget do lakh rupaye hai; The shopping cart is a stretch goal for the pilot.,"cart open | timing open | budget =₹2,00,000",Fail,Pass,Pass,Pass,cart unexpected task | cart wanted open got Confirmed yes shopping cart,,
+C075,Scope,"The checkout is a stretch goal for the pilot
+• Launch by 8 June 2031. Launch by 1 July 2031.",checkout open | timing conflict,Fail,Pass,Pass,Pass,checkout unexpected task | checkout wanted open got Confirmed yes checkout,,
+C076,Scope,"Use a simple style. We supply the copy.
+The gift wrapping selector is a stretch goal for the pilot.",gift open | style open | copy confirmed,Fail,Pass,Pass,Pass,gift unexpected task | gift wanted open got Confirmed yes gift wrapping selector,,
+C077,Scope,We have no objections to the blog. Go live on 04/06/2030. Budget do lakh rupaye hai.,"blog open | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C078,Scope,Launch by 8 June 2031. Launch by 1 July 2031; We have no objections to the customer login.,login open | timing conflict,Pass,Pass,Pass,Pass,,,
+C079,Scope,"We have no objections to the SEO
+• Use a simple style. We supply the copy.",seo open | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C080,Scope,"We can spend up to ₹75,000. No online payments.
+We have no objections to the admin dashboard.","admin open | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C081,Scope,The live chat was explicitly vetoed by the owner. Launch by 8 June 2031. Launch by 1 July 2031.,chat hold | timing conflict,Pass,Fail,Pass,Pass,,,
+C082,Scope,Use a simple style. We supply the copy; The location map was explicitly vetoed by the owner.,map hold | style open | copy confirmed,Pass,Fail,Pass,Pass,,,
+C083,Scope,"The search bar was explicitly vetoed by the owner
+• We can spend up to ₹75,000. No online payments.","search hold | budget =up to ₹75,000 | payments no",Pass,Fail,Pass,Pass,,,
+C084,Scope,"We need 5 pages: Home, Support and FAQ.
+The product catalogue was explicitly vetoed by the owner.",catalogue hold | pages conflict,Pass,Fail,Pass,Pass,,,
+C085,Scope,The shopping cart is still awaiting clearance. Use a simple style. We supply the copy.,cart open | style open | copy confirmed,Pass,Pass,Pass,Pass,,,
+C086,Scope,"We can spend up to ₹75,000. No online payments; The checkout is still awaiting clearance.","checkout open | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C087,Scope,"The gift wrapping selector is still awaiting clearance
+• We need 5 pages: Home, Support and FAQ.",gift open | pages conflict,Pass,Pass,Pass,Pass,,,
+C088,Scope,"Launch no later than 11 August 2032.
+The photo gallery is still awaiting clearance.",gallery open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C089,Scope,"The customer login must ship as part of the initial rollout. We can spend up to ₹75,000. No online payments.","login yes | budget =up to ₹75,000 | payments no",Pass,Pass,Pass,Pass,,,
+C090,Scope,"We need 5 pages: Home, Support and FAQ; The SEO must ship as part of the initial rollout.",seo yes | pages conflict,Pass,Pass,Pass,Pass,,,
+C091,Scope,"The admin dashboard must ship as part of the initial rollout
+• Launch no later than 11 August 2032.",admin yes | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C092,Scope,"We need it by 29 February 2031.
+The booking system must ship as part of the initial rollout.",booking yes | timing open,Pass,Pass,Pass,Pass,,,
+C093,Scope,"Please forgo the location map entirely. We need 5 pages: Home, Support and FAQ.",map no | pages conflict,Pass,Pass,Pass,Pass,,,
+C094,Scope,Launch no later than 11 August 2032; Please forgo the search bar entirely.,search no | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C095,Scope,"Please forgo the product catalogue entirely
+• We need it by 29 February 2031.",catalogue no | timing open,Pass,Pass,Pass,Pass,,,
+C096,Scope,"Deadline 2030-11-01. I will supply the photos.
+Please forgo the newsletter entirely.",newsletter no | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C097,Scope,An investor floated the idea of a checkout. Launch no later than 11 August 2032.,checkout open | timing =no later than 11 August 2032,Pass,Pass,Pass,Pass,,,
+C098,Scope,We need it by 29 February 2031; An investor floated the idea of a gift wrapping selector.,gift open | timing open,Pass,Pass,Pass,Pass,,,
+C099,Scope,"An investor floated the idea of a photo gallery
+• Deadline 2030-11-01. I will supply the photos.",gallery open | timing =2030-11-01 | photos confirmed,Pass,Pass,Pass,Pass,,,
+C100,Scope,"Go live on 04/06/2030. Budget do lakh rupaye hai.
+An investor floated the idea of a contact form.","form open | timing open | budget =₹2,00,000",Pass,Pass,Pass,Pass,,,
+C101,Budget,The total budget cannot exceed seventy-five thousand rupees. Build a bakery website with a contact form.,"budget =Up to ₹75,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C102,Budget,Do not collect online payments. Include a menu; The total budget cannot exceed seventy-five thousand rupees.,"budget =Up to ₹75,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C103,Budget,"The total budget cannot exceed seventy-five thousand rupees
+• Add a gallery. A gallery is out of scope.","budget =Up to ₹75,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C104,Budget,"We need either a blog or a newsletter.
+The total budget cannot exceed seventy-five thousand rupees.","budget =Up to ₹75,000 | blog open | newsletter open",Pass,Pass,Pass,Pass,,,
+C105,Budget,Budget is between two lakh and three lakh fifty thousand rupees. Do not collect online payments. Include a menu.,"budget =₹2,00,000 – ₹3,50,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C106,Budget,Add a gallery. A gallery is out of scope; Budget is between two lakh and three lakh fifty thousand rupees.,"budget =₹2,00,000 – ₹3,50,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C107,Budget,"Budget is between two lakh and three lakh fifty thousand rupees
+• We need either a blog or a newsletter.","budget =₹2,00,000 – ₹3,50,000 | blog open | newsletter open",Pass,Pass,Pass,Pass,,,
+C108,Budget,"Our client will supply photos and you will write the copy.
+Budget is between two lakh and three lakh fifty thousand rupees.","budget =₹2,00,000 – ₹3,50,000 | photos confirmed | copy confirmed",Pass,Pass,Pass,Pass,,,
+C109,Budget,Budget ek lakh pachaas hazaar rupaye hai. Add a gallery. A gallery is out of scope.,"budget =₹1,50,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C110,Budget,We need either a blog or a newsletter; Budget ek lakh pachaas hazaar rupaye hai.,"budget =₹1,50,000 | blog open | newsletter open",Pass,Pass,Pass,Pass,,,
+C111,Budget,"Budget ek lakh pachaas hazaar rupaye hai
+• Our client will supply photos and you will write the copy.","budget =₹1,50,000 | photos confirmed | copy confirmed",Pass,Pass,Pass,Pass,,,
+C112,Budget,"Add booking only if the owner approves.
+Budget ek lakh pachaas hazaar rupaye hai.","budget =₹1,50,000 | booking open",Pass,Pass,Pass,Pass,,,
+C113,Budget,बजट तीन लाख पच्चीस हजार रुपये है. We need either a blog or a newsletter.,"budget =₹3,25,000 | blog open | newsletter open",Pass,Pass,Pass,Pass,,,
+C114,Budget,Our client will supply photos and you will write the copy; बजट तीन लाख पच्चीस हजार रुपये है.,"budget =₹3,25,000 | photos confirmed | copy confirmed",Pass,Pass,Pass,Pass,,,
+C115,Budget,"बजट तीन लाख पच्चीस हजार रुपये है
+• Add booking only if the owner approves.","budget =₹3,25,000 | booking open",Pass,Pass,Pass,Pass,,,
+C116,Budget,"Build three pages: Home, Work and Contact.
+बजट तीन लाख पच्चीस हजार रुपये है.","budget =₹3,25,000 | pages yes",Pass,Pass,Pass,Pass,,,
+C117,Budget,We can spend one crore twelve lakh sixty thousand five hundred rupees. Our client will supply photos and you will write the copy.,"budget =₹1,12,60,500 | photos confirmed | copy confirmed",Pass,Pass,Pass,Pass,,,
+C118,Budget,Add booking only if the owner approves; We can spend one crore twelve lakh sixty thousand five hundred rupees.,"budget =₹1,12,60,500 | booking open",Pass,Pass,Pass,Pass,,,
+C119,Budget,"We can spend one crore twelve lakh sixty thousand five hundred rupees
+• Build three pages: Home, Work and Contact.","budget =₹1,12,60,500 | pages yes",Pass,Pass,Pass,Pass,,,
+C120,Budget,"Keep checkout without mandatory login.
+We can spend one crore twelve lakh sixty thousand five hundred rupees.","budget =₹1,12,60,500 | checkout yes | login no",Pass,Pass,Pass,Pass,,,
+C121,Budget,The budget is roughly three lakh rupees plus GST. Add booking only if the owner approves.,budget unsettled | booking open,Pass,Pass,Pass,Pass,,,
+C122,Budget,"Build three pages: Home, Work and Contact; The budget is roughly three lakh rupees plus GST.",budget unsettled | pages yes,Pass,Pass,Pass,Pass,,,
+C123,Budget,"The budget is roughly three lakh rupees plus GST
+• Keep checkout without mandatory login.",budget unsettled | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C124,Budget,"Build a bakery website with a contact form.
+The budget is roughly three lakh rupees plus GST.",budget unsettled | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C125,Budget,"Budget is ₹35,000 per month for twelve months. Build three pages: Home, Work and Contact.",budget unsettled | pages yes,Pass,Pass,Pass,Pass,,,
+C126,Budget,"Keep checkout without mandatory login; Budget is ₹35,000 per month for twelve months.",budget unsettled | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C127,Budget,"Budget is ₹35,000 per month for twelve months
+• Build a bakery website with a contact form.",budget unsettled | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C128,Budget,"Do not collect online payments. Include a menu.
+Budget is ₹35,000 per month for twelve months.",budget unsettled | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C129,Budget,"The unit price is ₹650. The budget for the build is ₹92,000. Keep checkout without mandatory login.","budget =₹92,000 | checkout yes | login no",Pass,Pass,Pass,Pass,,,
+C130,Budget,"Build a bakery website with a contact form; The unit price is ₹650. The budget for the build is ₹92,000.","budget =₹92,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C131,Budget,"The unit price is ₹650. The budget for the build is ₹92,000
+• Do not collect online payments. Include a menu.","budget =₹92,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C132,Budget,"Add a gallery. A gallery is out of scope.
+The unit price is ₹650. The budget for the build is ₹92,000.","budget =₹92,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C133,Budget,Our spending limit is one hundred and twenty-five thousand dollars. Build a bakery website with a contact form.,"budget =Up to $125,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C134,Budget,Do not collect online payments. Include a menu; Our spending limit is one hundred and twenty-five thousand dollars.,"budget =Up to $125,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C135,Budget,"Our spending limit is one hundred and twenty-five thousand dollars
+• Add a gallery. A gallery is out of scope.","budget =Up to $125,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C136,Budget,"We need either a blog or a newsletter.
+Our spending limit is one hundred and twenty-five thousand dollars.","budget =Up to $125,000 | blog open | newsletter open",Pass,Pass,Pass,Pass,,,
+C137,Budget,"Budget ₹80,000. Budget ₹95,000. Do not collect online payments. Include a menu.",budget conflict | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C138,Budget,"Add a gallery. A gallery is out of scope; Budget ₹80,000. Budget ₹95,000.",budget conflict | gallery conflict,Pass,Pass,Pass,Pass,,,
+C139,Budget,"Budget ₹80,000. Budget ₹95,000
+• We need either a blog or a newsletter.",budget conflict | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C140,Budget,"Our client will supply photos and you will write the copy.
+Budget ₹80,000. Budget ₹95,000.",budget conflict | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C141,Budget,"Budget ₹1.5 lakh. Our budget is ₹1,50,000. Add a gallery. A gallery is out of scope.",budget confirmed | gallery conflict,Pass,Pass,Pass,Pass,,,
+C142,Budget,"We need either a blog or a newsletter; Budget ₹1.5 lakh. Our budget is ₹1,50,000.",budget confirmed | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C143,Budget,"Budget ₹1.5 lakh. Our budget is ₹1,50,000
+• Our client will supply photos and you will write the copy.",budget confirmed | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C144,Budget,"Add booking only if the owner approves.
+Budget ₹1.5 lakh. Our budget is ₹1,50,000.",budget confirmed | booking open,Pass,Pass,Pass,Pass,,,
+C145,Budget,"Budget ₹60,000 plus 18% GST. We need either a blog or a newsletter.",budget unsettled | blog open | newsletter open,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹60,000",,
+C146,Budget,"Our client will supply photos and you will write the copy; Budget ₹60,000 plus 18% GST.",budget unsettled | photos confirmed | copy confirmed,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹60,000",,
+C147,Budget,"Budget ₹60,000 plus 18% GST
+• Add booking only if the owner approves.",budget unsettled | booking open,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹60,000",,
+C148,Budget,"Build three pages: Home, Work and Contact.
+Budget ₹60,000 plus 18% GST.",budget unsettled | pages yes,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹60,000",,
+C149,Budget,"We can spend ₹75,000 to ₹45,000. Our client will supply photos and you will write the copy.",budget unsettled | photos confirmed | copy confirmed,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹75,000 to ₹45,000",,
+C150,Budget,"Add booking only if the owner approves; We can spend ₹75,000 to ₹45,000.",budget unsettled | booking open,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹75,000 to ₹45,000",,
+C151,Budget,"We can spend ₹75,000 to ₹45,000
+• Build three pages: Home, Work and Contact.",budget unsettled | pages yes,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹75,000 to ₹45,000",,
+C152,Budget,"Keep checkout without mandatory login.
+We can spend ₹75,000 to ₹45,000.",budget unsettled | checkout yes | login no,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹75,000 to ₹45,000",,
+C153,Budget,"The budget is ₹55,000 or USD 700. Add booking only if the owner approves.",budget unsettled | booking open,Pass,Pass,Pass,Pass,,,
+C154,Budget,"Build three pages: Home, Work and Contact; The budget is ₹55,000 or USD 700.",budget unsettled | pages yes,Pass,Pass,Pass,Pass,,,
+C155,Budget,"The budget is ₹55,000 or USD 700
+• Keep checkout without mandatory login.",budget unsettled | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C156,Budget,"Build a bakery website with a contact form.
+The budget is ₹55,000 or USD 700.",budget unsettled | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C157,Budget,"Our budget is INR 3,45,678.90. Build three pages: Home, Work and Contact.","budget =INR 3,45,678.90 | pages yes",Pass,Pass,Pass,Pass,,,
+C158,Budget,"Keep checkout without mandatory login; Our budget is INR 3,45,678.90.","budget =INR 3,45,678.90 | checkout yes | login no",Pass,Pass,Pass,Pass,,,
+C159,Budget,"Our budget is INR 3,45,678.90
+• Build a bakery website with a contact form.","budget =INR 3,45,678.90 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C160,Budget,"Do not collect online payments. Include a menu.
+Our budget is INR 3,45,678.90.","budget =INR 3,45,678.90 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C161,Budget,Our minimum budget is eighty thousand euros. Keep checkout without mandatory login.,"budget =At least €80,000 | checkout yes | login no",Pass,Pass,Pass,Pass,,,
+C162,Budget,Build a bakery website with a contact form; Our minimum budget is eighty thousand euros.,"budget =At least €80,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C163,Budget,"Our minimum budget is eighty thousand euros
+• Do not collect online payments. Include a menu.","budget =At least €80,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C164,Budget,"Add a gallery. A gallery is out of scope.
+Our minimum budget is eighty thousand euros.","budget =At least €80,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C165,Budget,"Maximum budget is two lakh rupees. We paid ₹20,000 last year. Build a bakery website with a contact form.","budget =Up to ₹2,00,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C166,Budget,"Do not collect online payments. Include a menu; Maximum budget is two lakh rupees. We paid ₹20,000 last year.","budget =Up to ₹2,00,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C167,Budget,"Maximum budget is two lakh rupees. We paid ₹20,000 last year
+• Add a gallery. A gallery is out of scope.","budget =Up to ₹2,00,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C168,Budget,"We need either a blog or a newsletter.
+Maximum budget is two lakh rupees. We paid ₹20,000 last year.","budget =Up to ₹2,00,000 | blog open | newsletter open",Pass,Pass,Pass,Pass,,,
+C169,Budget,"The quoted budget is ₹40,000 excluding VAT. Do not collect online payments. Include a menu.",budget unsettled | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C170,Budget,"Add a gallery. A gallery is out of scope; The quoted budget is ₹40,000 excluding VAT.",budget unsettled | gallery conflict,Pass,Pass,Pass,Pass,,,
+C171,Budget,"The quoted budget is ₹40,000 excluding VAT
+• We need either a blog or a newsletter.",budget unsettled | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C172,Budget,"Our client will supply photos and you will write the copy.
+The quoted budget is ₹40,000 excluding VAT.",budget unsettled | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C173,Budget,Budget: fifty thousand to sixty thousand. Add a gallery. A gallery is out of scope.,budget unsettled | gallery conflict,Pass,Pass,Pass,Pass,,,
+C174,Budget,We need either a blog or a newsletter; Budget: fifty thousand to sixty thousand.,budget unsettled | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C175,Budget,"Budget: fifty thousand to sixty thousand
+• Our client will supply photos and you will write the copy.",budget unsettled | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C176,Budget,"Add booking only if the owner approves.
+Budget: fifty thousand to sixty thousand.",budget unsettled | booking open,Pass,Pass,Pass,Pass,,,
+C177,Budget,"The budget is one lakh rupees. The final budget is ₹1,00,000. We need either a blog or a newsletter.",budget confirmed | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C178,Budget,"Our client will supply photos and you will write the copy; The budget is one lakh rupees. The final budget is ₹1,00,000.",budget confirmed | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C179,Budget,"The budget is one lakh rupees. The final budget is ₹1,00,000
+• Add booking only if the owner approves.",budget confirmed | booking open,Pass,Pass,Pass,Pass,,,
+C180,Budget,"Build three pages: Home, Work and Contact.
+The budget is one lakh rupees. The final budget is ₹1,00,000.",budget confirmed | pages yes,Pass,Pass,Pass,Pass,,,
+C181,Budget,Our budget is between fifty and seventy thousand rupees. Our client will supply photos and you will write the copy.,budget unsettled | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C182,Budget,Add booking only if the owner approves; Our budget is between fifty and seventy thousand rupees.,budget unsettled | booking open,Pass,Pass,Pass,Pass,,,
+C183,Budget,"Our budget is between fifty and seventy thousand rupees
+• Build three pages: Home, Work and Contact.",budget unsettled | pages yes,Pass,Pass,Pass,Pass,,,
+C184,Budget,"Keep checkout without mandatory login.
+Our budget is between fifty and seventy thousand rupees.",budget unsettled | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C185,Budget,The spending cap is ninety thousand rupees. Add booking only if the owner approves.,"budget =Up to ₹90,000 | booking open",Pass,Pass,Pass,Pass,,,
+C186,Budget,"Build three pages: Home, Work and Contact; The spending cap is ninety thousand rupees.","budget =Up to ₹90,000 | pages yes",Pass,Pass,Pass,Pass,,,
+C187,Budget,"The spending cap is ninety thousand rupees
+• Keep checkout without mandatory login.","budget =Up to ₹90,000 | checkout yes | login no",Pass,Pass,Pass,Pass,,,
+C188,Budget,"Build a bakery website with a contact form.
+The spending cap is ninety thousand rupees.","budget =Up to ₹90,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C189,Budget,"The project budget is negative five thousand rupees. Build three pages: Home, Work and Contact.",budget unsettled | pages yes,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹5,000",,
+C190,Budget,Keep checkout without mandatory login; The project budget is negative five thousand rupees.,budget unsettled | checkout yes | login no,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹5,000",,
+C191,Budget,"The project budget is negative five thousand rupees
+• Build a bakery website with a contact form.",budget unsettled | project yes | form yes | formFields missing,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹5,000",,
+C192,Budget,"Do not collect online payments. Include a menu.
+The project budget is negative five thousand rupees.",budget unsettled | payments no | menu yes,Fail,Fail,Pass,Pass,"budget wanted unsettled got Confirmed  ₹5,000",,
+C193,Budget,Budget is no more than one lakh twenty thousand rupees. Keep checkout without mandatory login.,"budget =Up to ₹1,20,000 | checkout yes | login no",Pass,Pass,Pass,Pass,,,
+C194,Budget,Build a bakery website with a contact form; Budget is no more than one lakh twenty thousand rupees.,"budget =Up to ₹1,20,000 | project yes | form yes | formFields missing",Pass,Pass,Pass,Pass,,,
+C195,Budget,"Budget is no more than one lakh twenty thousand rupees
+• Do not collect online payments. Include a menu.","budget =Up to ₹1,20,000 | payments no | menu yes",Pass,Pass,Pass,Pass,,,
+C196,Budget,"Add a gallery. A gallery is out of scope.
+Budget is no more than one lakh twenty thousand rupees.","budget =Up to ₹1,20,000 | gallery conflict",Pass,Pass,Pass,Pass,,,
+C197,Budget,"Our budget is ₹1,00,00 including all taxes. Build a bakery website with a contact form.",budget unsettled | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C198,Budget,"Do not collect online payments. Include a menu; Our budget is ₹1,00,00 including all taxes.",budget unsettled | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C199,Budget,"Our budget is ₹1,00,00 including all taxes
+• Add a gallery. A gallery is out of scope.",budget unsettled | gallery conflict,Pass,Pass,Pass,Pass,,,
+C200,Budget,"We need either a blog or a newsletter.
+Our budget is ₹1,00,00 including all taxes.",budget unsettled | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C201,Dates,The site must launch before 15 April 2030. Build a bakery website with a contact form.,timing =before 15 April 2030 | project yes | form yes | formFields missing,Fail,Fail,Pass,Pass,project_bakery_website unexpected task,,
+C202,Dates,Do not collect online payments. Include a menu; The site must launch before 15 April 2030.,timing =before 15 April 2030 | payments no | menu yes,Fail,Fail,Pass,Pass,project unexpected task,,
+C203,Dates,"The site must launch before 15 April 2030
+• Add a gallery. A gallery is out of scope.",timing =before 15 April 2030 | gallery conflict,Fail,Fail,Pass,Pass,project unexpected task,,
+C204,Dates,"We need either a blog or a newsletter.
+The site must launch before 15 April 2030.",timing =before 15 April 2030 | blog open | newsletter open,Fail,Fail,Pass,Pass,project unexpected task,,
+C205,Dates,Launch 29 February 2100. Do not collect online payments. Include a menu.,timing open | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C206,Dates,Add a gallery. A gallery is out of scope; Launch 29 February 2100.,timing open | gallery conflict,Pass,Pass,Pass,Pass,,,
+C207,Dates,"Launch 29 February 2100
+• We need either a blog or a newsletter.",timing open | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C208,Dates,"Our client will supply photos and you will write the copy.
+Launch 29 February 2100.",timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C209,Dates,We will go live on 29 February 2032. Add a gallery. A gallery is out of scope.,timing =29 February 2032 | gallery conflict,Pass,Pass,Pass,Pass,,,
+C210,Dates,We need either a blog or a newsletter; We will go live on 29 February 2032.,timing =29 February 2032 | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C211,Dates,"We will go live on 29 February 2032
+• Our client will supply photos and you will write the copy.",timing =29 February 2032 | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C212,Dates,"Add booking only if the owner approves.
+We will go live on 29 February 2032.",timing =29 February 2032 | booking open,Pass,Pass,Pass,Pass,,,
+C213,Dates,Launch on 2031-04-31. We need either a blog or a newsletter.,timing open | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C214,Dates,Our client will supply photos and you will write the copy; Launch on 2031-04-31.,timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C215,Dates,"Launch on 2031-04-31
+• Add booking only if the owner approves.",timing open | booking open,Pass,Pass,Pass,Pass,,,
+C216,Dates,"Build three pages: Home, Work and Contact.
+Launch on 2031-04-31.",timing open | pages yes,Pass,Pass,Pass,Pass,,,
+C217,Dates,Release on 19/08/30. Our client will supply photos and you will write the copy.,timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C218,Dates,Add booking only if the owner approves; Release on 19/08/30.,timing open | booking open,Pass,Pass,Pass,Pass,,,
+C219,Dates,"Release on 19/08/30
+• Build three pages: Home, Work and Contact.",timing open | pages yes,Pass,Pass,Pass,Pass,,,
+C220,Dates,"Keep checkout without mandatory login.
+Release on 19/08/30.",timing open | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C221,Dates,Kickoff on 1 May 2030. Go live by 21 May 2030. Add booking only if the owner approves.,timing =21 May 2030 | booking open,Pass,Pass,Pass,Pass,,,
+C222,Dates,"Build three pages: Home, Work and Contact; Kickoff on 1 May 2030. Go live by 21 May 2030.",timing =21 May 2030 | pages yes,Pass,Pass,Pass,Pass,,,
+C223,Dates,"Kickoff on 1 May 2030. Go live by 21 May 2030
+• Keep checkout without mandatory login.",timing =21 May 2030 | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C224,Dates,"Build a bakery website with a contact form.
+Kickoff on 1 May 2030. Go live by 21 May 2030.",timing =21 May 2030 | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C225,Dates,"The invoice is due by 03 July 2031. Build three pages: Home, Work and Contact.",timing missing | pages yes,Pass,Pass,Pass,Pass,,,
+C226,Dates,Keep checkout without mandatory login; The invoice is due by 03 July 2031.,timing missing | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C227,Dates,"The invoice is due by 03 July 2031
+• Build a bakery website with a contact form.",timing missing | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C228,Dates,"Do not collect online payments. Include a menu.
+The invoice is due by 03 July 2031.",timing missing | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C229,Dates,"Ship on 2032-08-24. Launch August 24th, 2032. Keep checkout without mandatory login.",timing confirmed | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C230,Dates,"Build a bakery website with a contact form; Ship on 2032-08-24. Launch August 24th, 2032.",timing confirmed | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C231,Dates,"Ship on 2032-08-24. Launch August 24th, 2032
+• Do not collect online payments. Include a menu.",timing confirmed | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C232,Dates,"Add a gallery. A gallery is out of scope.
+Ship on 2032-08-24. Launch August 24th, 2032.",timing confirmed | gallery conflict,Pass,Pass,Pass,Pass,,,
+C233,Dates,Launch between 2 March 2031 and 7 March 2031. Build a bakery website with a contact form.,timing open | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C234,Dates,Do not collect online payments. Include a menu; Launch between 2 March 2031 and 7 March 2031.,timing open | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C235,Dates,"Launch between 2 March 2031 and 7 March 2031
+• Add a gallery. A gallery is out of scope.",timing open | gallery conflict,Pass,Pass,Pass,Pass,,,
+C236,Dates,"We need either a blog or a newsletter.
+Launch between 2 March 2031 and 7 March 2031.",timing open | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C237,Dates,The launch date is still up in the air. Do not collect online payments. Include a menu.,timing unsettled | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C238,Dates,Add a gallery. A gallery is out of scope; The launch date is still up in the air.,timing unsettled | gallery conflict,Pass,Pass,Pass,Pass,,,
+C239,Dates,"The launch date is still up in the air
+• We need either a blog or a newsletter.",timing unsettled | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C240,Dates,"Our client will supply photos and you will write the copy.
+The launch date is still up in the air.",timing unsettled | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C241,Dates,Go live within three weeks of approval. Add a gallery. A gallery is out of scope.,timing open | gallery conflict,Fail,Fail,Pass,Pass,timing wanted open got Missing  ,,
+C242,Dates,We need either a blog or a newsletter; Go live within three weeks of approval.,timing open | blog open | newsletter open,Fail,Fail,Pass,Pass,timing wanted open got Missing  ,,
+C243,Dates,"Go live within three weeks of approval
+• Our client will supply photos and you will write the copy.",timing open | photos confirmed | copy confirmed,Fail,Fail,Pass,Pass,timing wanted open got Missing  ,,
+C244,Dates,"Add booking only if the owner approves.
+Go live within three weeks of approval.",timing open | booking open,Fail,Fail,Pass,Pass,timing wanted open got Missing  ,,
+C245,Dates,Please launch 30th February 2032 at noon. We need either a blog or a newsletter.,timing open | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C246,Dates,Our client will supply photos and you will write the copy; Please launch 30th February 2032 at noon.,timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C247,Dates,"Please launch 30th February 2032 at noon
+• Add booking only if the owner approves.",timing open | booking open,Pass,Pass,Pass,Pass,,,
+C248,Dates,"Build three pages: Home, Work and Contact.
+Please launch 30th February 2032 at noon.",timing open | pages yes,Pass,Pass,Pass,Pass,,,
+C249,Dates,Deadline is 31 December 2024. Our client will supply photos and you will write the copy.,timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C250,Dates,Add booking only if the owner approves; Deadline is 31 December 2024.,timing open | booking open,Pass,Pass,Pass,Pass,,,
+C251,Dates,"Deadline is 31 December 2024
+• Build three pages: Home, Work and Contact.",timing open | pages yes,Pass,Pass,Pass,Pass,,,
+C252,Dates,"Keep checkout without mandatory login.
+Deadline is 31 December 2024.",timing open | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C253,Dates,We could launch around 20 May 2032. Add booking only if the owner approves.,timing open | booking open,Pass,Pass,Pass,Pass,,,
+C254,Dates,"Build three pages: Home, Work and Contact; We could launch around 20 May 2032.",timing open | pages yes,Pass,Pass,Pass,Pass,,,
+C255,Dates,"We could launch around 20 May 2032
+• Keep checkout without mandatory login.",timing open | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C256,Dates,"Build a bakery website with a contact form.
+We could launch around 20 May 2032.",timing open | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C257,Dates,"Ship by 8 January 2031. Deadline 15 February 2031. Build three pages: Home, Work and Contact.",timing conflict | pages yes,Pass,Pass,Pass,Pass,,,
+C258,Dates,Keep checkout without mandatory login; Ship by 8 January 2031. Deadline 15 February 2031.,timing conflict | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C259,Dates,"Ship by 8 January 2031. Deadline 15 February 2031
+• Build a bakery website with a contact form.",timing conflict | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C260,Dates,"Do not collect online payments. Include a menu.
+Ship by 8 January 2031. Deadline 15 February 2031.",timing conflict | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C261,Dates,Launch no earlier than 3 September 2033. Keep checkout without mandatory login.,timing =no earlier than 3 September 2033 | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C262,Dates,Build a bakery website with a contact form; Launch no earlier than 3 September 2033.,timing =no earlier than 3 September 2033 | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C263,Dates,"Launch no earlier than 3 September 2033
+• Do not collect online payments. Include a menu.",timing =no earlier than 3 September 2033 | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C264,Dates,"Add a gallery. A gallery is out of scope.
+Launch no earlier than 3 September 2033.",timing =no earlier than 3 September 2033 | gallery conflict,Pass,Pass,Pass,Pass,,,
+C265,Dates,First draft due 6 June 2031. Final deadline 12 June 2031. Build a bakery website with a contact form.,timing =12 June 2031 | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C266,Dates,Do not collect online payments. Include a menu; First draft due 6 June 2031. Final deadline 12 June 2031.,timing =12 June 2031 | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C267,Dates,"First draft due 6 June 2031. Final deadline 12 June 2031
+• Add a gallery. A gallery is out of scope.",timing =12 June 2031 | gallery conflict,Pass,Pass,Pass,Pass,,,
+C268,Dates,"We need either a blog or a newsletter.
+First draft due 6 June 2031. Final deadline 12 June 2031.",timing =12 June 2031 | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C269,Dates,We need the release by next Friday. Do not collect online payments. Include a menu.,timing open | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C270,Dates,Add a gallery. A gallery is out of scope; We need the release by next Friday.,timing open | gallery conflict,Pass,Pass,Pass,Pass,,,
+C271,Dates,"We need the release by next Friday
+• We need either a blog or a newsletter.",timing open | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C272,Dates,"Our client will supply photos and you will write the copy.
+We need the release by next Friday.",timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C273,Dates,Launch on or after 1 October 2033. Add a gallery. A gallery is out of scope.,timing =on or after 1 October 2033 | gallery conflict,Pass,Pass,Pass,Pass,,,
+C274,Dates,We need either a blog or a newsletter; Launch on or after 1 October 2033.,timing =on or after 1 October 2033 | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C275,Dates,"Launch on or after 1 October 2033
+• Our client will supply photos and you will write the copy.",timing =on or after 1 October 2033 | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C276,Dates,"Add booking only if the owner approves.
+Launch on or after 1 October 2033.",timing =on or after 1 October 2033 | booking open,Pass,Pass,Pass,Pass,,,
+C277,Dates,Go live by 15 May 2030 only if the board agrees. We need either a blog or a newsletter.,timing open | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C278,Dates,Our client will supply photos and you will write the copy; Go live by 15 May 2030 only if the board agrees.,timing open | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C279,Dates,"Go live by 15 May 2030 only if the board agrees
+• Add booking only if the owner approves.",timing open | booking open,Pass,Pass,Pass,Pass,,,
+C280,Dates,"Build three pages: Home, Work and Contact.
+Go live by 15 May 2030 only if the board agrees.",timing open | pages yes,Pass,Pass,Pass,Pass,,,
+C281,Dates,Urgent. The deadline is 9th November 2031. Our client will supply photos and you will write the copy.,timing =9th November 2031 | photos confirmed | copy confirmed,Pass,Pass,Pass,Pass,,,
+C282,Dates,Add booking only if the owner approves; Urgent. The deadline is 9th November 2031.,timing =9th November 2031 | booking open,Pass,Pass,Pass,Pass,,,
+C283,Dates,"Urgent. The deadline is 9th November 2031
+• Build three pages: Home, Work and Contact.",timing =9th November 2031 | pages yes,Pass,Pass,Pass,Pass,,,
+C284,Dates,"Keep checkout without mandatory login.
+Urgent. The deadline is 9th November 2031.",timing =9th November 2031 | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C285,Dates,Launch on the 31st of June 2031. Add booking only if the owner approves.,timing unsettled | booking open,Pass,Pass,Pass,Pass,,,
+C286,Dates,"Build three pages: Home, Work and Contact; Launch on the 31st of June 2031.",timing unsettled | pages yes,Pass,Pass,Pass,Pass,,,
+C287,Dates,"Launch on the 31st of June 2031
+• Keep checkout without mandatory login.",timing unsettled | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C288,Dates,"Build a bakery website with a contact form.
+Launch on the 31st of June 2031.",timing unsettled | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C289,Dates,"The release is tentatively scheduled for 12 January 2030. Build three pages: Home, Work and Contact.",timing open | pages yes,Fail,Fail,Pass,Pass,timing wanted open got Confirmed  12 January 2030,,
+C290,Dates,Keep checkout without mandatory login; The release is tentatively scheduled for 12 January 2030.,timing open | checkout yes | login no,Fail,Fail,Pass,Pass,timing wanted open got Confirmed  12 January 2030,,
+C291,Dates,"The release is tentatively scheduled for 12 January 2030
+• Build a bakery website with a contact form.",timing open | project yes | form yes | formFields missing,Fail,Fail,Pass,Pass,timing wanted open got Confirmed  12 January 2030,,
+C292,Dates,"Do not collect online payments. Include a menu.
+The release is tentatively scheduled for 12 January 2030.",timing open | payments no | menu yes,Fail,Fail,Pass,Pass,timing wanted open got Confirmed  12 January 2030,,
+C293,Dates,The launch was postponed from 5 April 2030 to 6 April 2030. Keep checkout without mandatory login.,timing unsettled | checkout yes | login no,Pass,Pass,Pass,Pass,,,
+C294,Dates,Build a bakery website with a contact form; The launch was postponed from 5 April 2030 to 6 April 2030.,timing unsettled | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C295,Dates,"The launch was postponed from 5 April 2030 to 6 April 2030
+• Do not collect online payments. Include a menu.",timing unsettled | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C296,Dates,"Add a gallery. A gallery is out of scope.
+The launch was postponed from 5 April 2030 to 6 April 2030.",timing unsettled | gallery conflict,Pass,Pass,Pass,Pass,,,
+C297,Dates,Go live no later than 2032-12-01. Build a bakery website with a contact form.,timing =no later than 2032-12-01 | project yes | form yes | formFields missing,Pass,Pass,Pass,Pass,,,
+C298,Dates,Do not collect online payments. Include a menu; Go live no later than 2032-12-01.,timing =no later than 2032-12-01 | payments no | menu yes,Pass,Pass,Pass,Pass,,,
+C299,Dates,"Go live no later than 2032-12-01
+• Add a gallery. A gallery is out of scope.",timing =no later than 2032-12-01 | gallery conflict,Pass,Pass,Pass,Pass,,,
+C300,Dates,"We need either a blog or a newsletter.
+Go live no later than 2032-12-01.",timing =no later than 2032-12-01 | blog open | newsletter open,Pass,Pass,Pass,Pass,,,
+C301,Mixed,Build a web portal with SSO and CRM integration. Budget one lakh ten thousand rupees. Go live ASAP.,"project yes | sso yes | crm yes | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C302,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000; Build a web portal with SSO and CRM integration.","project yes | sso yes | crm yes | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C303,Mixed,"Build a web portal with SSO and CRM integration
+• Launch 2 April 2032. A deposit of ₹650 is due.",project yes | sso yes | crm yes | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C304,Mixed,"The maximum budget is ₹1.4 lakh. Launch tomorrow.
+Build a web portal with SSO and CRM integration.",project yes | sso yes | crm yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C305,Mixed,"Allow checkout without requiring a login. The deadline is 2029-02-29. We can spend ₹85,000.","checkout yes | login no | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C306,Mixed,Launch 2 April 2032. A deposit of ₹650 is due; Allow checkout without requiring a login.,checkout yes | login no | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C307,Mixed,"Allow checkout without requiring a login
+• The maximum budget is ₹1.4 lakh. Launch tomorrow.",checkout yes | login no | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C308,Mixed,"बजट दो लाख रुपये है। Launch on 1 April 2031.
+Allow checkout without requiring a login.","checkout yes | login no | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C309,Mixed,Add a gallery. No gallery. Include a blog. Launch 2 April 2032. A deposit of ₹650 is due.,gallery conflict | blog yes | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C310,Mixed,The maximum budget is ₹1.4 lakh. Launch tomorrow; Add a gallery. No gallery. Include a blog.,gallery conflict | blog yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C311,Mixed,"Add a gallery. No gallery. Include a blog
+• बजट दो लाख रुपये है। Launch on 1 April 2031.","gallery conflict | blog yes | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C312,Mixed,"Deadline 2031-05-10. We have not settled the budget.
+Add a gallery. No gallery. Include a blog.",gallery conflict | blog yes | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C313,Mixed,No newsletter or blog. Add a gallery. The maximum budget is ₹1.4 lakh. Launch tomorrow.,blog no | newsletter no | gallery yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C314,Mixed,बजट दो लाख रुपये है। Launch on 1 April 2031; No newsletter or blog. Add a gallery.,"blog no | newsletter no | gallery yes | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C315,Mixed,"No newsletter or blog. Add a gallery
+• Deadline 2031-05-10. We have not settled the budget.",blog no | newsletter no | gallery yes | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C316,Mixed,"Budget one lakh ten thousand rupees. Go live ASAP.
+No newsletter or blog. Add a gallery.","blog no | newsletter no | gallery yes | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C317,Mixed,"Create a shop with a cart, but exclude checkout. बजट दो लाख रुपये है। Launch on 1 April 2031.","project yes | cart yes | checkout no | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C318,Mixed,"Deadline 2031-05-10. We have not settled the budget; Create a shop with a cart, but exclude checkout.",project yes | cart yes | checkout no | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C319,Mixed,"Create a shop with a cart, but exclude checkout
+• Budget one lakh ten thousand rupees. Go live ASAP.","project yes | cart yes | checkout no | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C320,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000.
+Create a shop with a cart, but exclude checkout.","project yes | cart yes | checkout no | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C321,Mixed,Include a booking form and a contact form. Deadline 2031-05-10. We have not settled the budget.,booking yes | form yes | bookingFlow missing | formFields missing | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C322,Mixed,Budget one lakh ten thousand rupees. Go live ASAP; Include a booking form and a contact form.,"booking yes | form yes | bookingFlow missing | formFields missing | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C323,Mixed,"Include a booking form and a contact form
+• The deadline is 2029-02-29. We can spend ₹85,000.","booking yes | form yes | bookingFlow missing | formFields missing | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C324,Mixed,"Launch 2 April 2032. A deposit of ₹650 is due.
+Include a booking form and a contact form.",booking yes | form yes | bookingFlow missing | formFields missing | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C325,Mixed,Add a gallery and a newsletter. The former is optional. Budget one lakh ten thousand rupees. Go live ASAP.,"gallery open | newsletter yes | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C326,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000; Add a gallery and a newsletter. The former is optional.","gallery open | newsletter yes | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C327,Mixed,"Add a gallery and a newsletter. The former is optional
+• Launch 2 April 2032. A deposit of ₹650 is due.",gallery open | newsletter yes | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C328,Mixed,"The maximum budget is ₹1.4 lakh. Launch tomorrow.
+Add a gallery and a newsletter. The former is optional.",gallery open | newsletter yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C329,Mixed,"The client supplies the images and we write the text. The deadline is 2029-02-29. We can spend ₹85,000.","photos confirmed | copy confirmed | timing open | budget =₹85,000",Fail,Fail,Pass,Pass,photos wanted confirmed got Missing  ,,
+C330,Mixed,Launch 2 April 2032. A deposit of ₹650 is due; The client supplies the images and we write the text.,photos confirmed | copy confirmed | timing =2 April 2032 | budget missing,Fail,Fail,Pass,Pass,photos wanted confirmed got Missing  ,,
+C331,Mixed,"The client supplies the images and we write the text
+• The maximum budget is ₹1.4 lakh. Launch tomorrow.",photos confirmed | copy confirmed | budget =maximum budget is ₹1.4 lakh | timing open,Fail,Fail,Pass,Pass,photos wanted confirmed got Missing  ,,
+C332,Mixed,"बजट दो लाख रुपये है। Launch on 1 April 2031.
+The client supplies the images and we write the text.","photos confirmed | copy confirmed | budget =₹2,00,000 | timing =1 April 2031",Fail,Fail,Pass,Pass,photos wanted confirmed got Missing  ,,
+C333,Mixed,We will provide the copy. You will provide the copy. Launch 2 April 2032. A deposit of ₹650 is due.,copy conflict | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C334,Mixed,The maximum budget is ₹1.4 lakh. Launch tomorrow; We will provide the copy. You will provide the copy.,copy conflict | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C335,Mixed,"We will provide the copy. You will provide the copy
+• बजट दो लाख रुपये है। Launch on 1 April 2031.","copy conflict | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C336,Mixed,"Deadline 2031-05-10. We have not settled the budget.
+We will provide the copy. You will provide the copy.",copy conflict | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C337,Mixed,"Build four pages: Home, About, FAQ and Support. The maximum budget is ₹1.4 lakh. Launch tomorrow.",pages yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C338,Mixed,"बजट दो लाख रुपये है। Launch on 1 April 2031; Build four pages: Home, About, FAQ and Support.","pages yes | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C339,Mixed,"Build four pages: Home, About, FAQ and Support
+• Deadline 2031-05-10. We have not settled the budget.",pages yes | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C340,Mixed,"Budget one lakh ten thousand rupees. Go live ASAP.
+Build four pages: Home, About, FAQ and Support.","pages yes | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C341,Mixed,"Build two pages: Home, About and Contact. बजट दो लाख रुपये है। Launch on 1 April 2031.","pages conflict | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C342,Mixed,"Deadline 2031-05-10. We have not settled the budget; Build two pages: Home, About and Contact.",pages conflict | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C343,Mixed,"Build two pages: Home, About and Contact
+• Budget one lakh ten thousand rupees. Go live ASAP.","pages conflict | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C344,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000.
+Build two pages: Home, About and Contact.","pages conflict | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C345,Mixed,Add a newsletter now and a blog in phase two. Deadline 2031-05-10. We have not settled the budget.,newsletter yes | blog open | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C346,Mixed,Budget one lakh ten thousand rupees. Go live ASAP; Add a newsletter now and a blog in phase two.,"newsletter yes | blog open | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C347,Mixed,"Add a newsletter now and a blog in phase two
+• The deadline is 2029-02-29. We can spend ₹85,000.","newsletter yes | blog open | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C348,Mixed,"Launch 2 April 2032. A deposit of ₹650 is due.
+Add a newsletter now and a blog in phase two.",newsletter yes | blog open | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C349,Mixed,We require a website with a blog only if legal approves the blog. Budget one lakh ten thousand rupees. Go live ASAP.,"project yes | blog open | budget =₹1,10,000 | timing open",Fail,Fail,Pass,Pass,project wanted yes got Unclear  website,,
+C350,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000; We require a website with a blog only if legal approves the blog.","project yes | blog open | timing open | budget =₹85,000",Fail,Fail,Pass,Pass,project wanted yes got Unclear  website,,
+C351,Mixed,"We require a website with a blog only if legal approves the blog
+• Launch 2 April 2032. A deposit of ₹650 is due.",project yes | blog open | timing =2 April 2032 | budget missing,Fail,Fail,Pass,Pass,project wanted yes got Unclear  website,,
+C352,Mixed,"The maximum budget is ₹1.4 lakh. Launch tomorrow.
+We require a website with a blog only if legal approves the blog.",project yes | blog open | budget =maximum budget is ₹1.4 lakh | timing open,Fail,Fail,Pass,Pass,project wanted yes got Unclear  website,,
+C353,Mixed,"Require WCAG 2.2 AA compliance and multilingual support. The deadline is 2029-02-29. We can spend ₹85,000.","accessibility yes | localisation yes | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C354,Mixed,Launch 2 April 2032. A deposit of ₹650 is due; Require WCAG 2.2 AA compliance and multilingual support.,accessibility yes | localisation yes | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C355,Mixed,"Require WCAG 2.2 AA compliance and multilingual support
+• The maximum budget is ₹1.4 lakh. Launch tomorrow.",accessibility yes | localisation yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C356,Mixed,"बजट दो लाख रुपये है। Launch on 1 April 2031.
+Require WCAG 2.2 AA compliance and multilingual support.","accessibility yes | localisation yes | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C357,Mixed,We need role-based access control and faceted navigation. Launch 2 April 2032. A deposit of ₹650 is due.,access yes | filters yes | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C358,Mixed,The maximum budget is ₹1.4 lakh. Launch tomorrow; We need role-based access control and faceted navigation.,access yes | filters yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C359,Mixed,"We need role-based access control and faceted navigation
+• बजट दो लाख रुपये है। Launch on 1 April 2031.","access yes | filters yes | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C360,Mixed,"Deadline 2031-05-10. We have not settled the budget.
+We need role-based access control and faceted navigation.",access yes | filters yes | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C361,Mixed,Build a shop with a product catalogue. Do not omit the cart. The maximum budget is ₹1.4 lakh. Launch tomorrow.,project yes | catalogue yes | cart yes | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C362,Mixed,बजट दो लाख रुपये है। Launch on 1 April 2031; Build a shop with a product catalogue. Do not omit the cart.,"project yes | catalogue yes | cart yes | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C363,Mixed,"Build a shop with a product catalogue. Do not omit the cart
+• Deadline 2031-05-10. We have not settled the budget.",project yes | catalogue yes | cart yes | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C364,Mixed,"Budget one lakh ten thousand rupees. Go live ASAP.
+Build a shop with a product catalogue. Do not omit the cart.","project yes | catalogue yes | cart yes | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C365,Mixed,A simple website with a gallery. Payments nahi chahiye. बजट दो लाख रुपये है। Launch on 1 April 2031.,"style open | project yes | gallery yes | payments no | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C366,Mixed,Deadline 2031-05-10. We have not settled the budget; A simple website with a gallery. Payments nahi chahiye.,style open | project yes | gallery yes | payments no | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C367,Mixed,"A simple website with a gallery. Payments nahi chahiye
+• Budget one lakh ten thousand rupees. Go live ASAP.","style open | project yes | gallery yes | payments no | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C368,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000.
+A simple website with a gallery. Payments nahi chahiye.","style open | project yes | gallery yes | payments no | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C369,Mixed,"Use a blog or a newsletter, whichever costs less. Deadline 2031-05-10. We have not settled the budget.",newsletter open | blog open | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C370,Mixed,"Budget one lakh ten thousand rupees. Go live ASAP; Use a blog or a newsletter, whichever costs less.","newsletter open | blog open | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C371,Mixed,"Use a blog or a newsletter, whichever costs less
+• The deadline is 2029-02-29. We can spend ₹85,000.","newsletter open | blog open | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C372,Mixed,"Launch 2 April 2032. A deposit of ₹650 is due.
+Use a blog or a newsletter, whichever costs less.",newsletter open | blog open | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C373,Mixed,A blog is required but a gallery is forbidden. Budget one lakh ten thousand rupees. Go live ASAP.,"blog yes | gallery no | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C374,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000; A blog is required but a gallery is forbidden.","blog yes | gallery no | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C375,Mixed,"A blog is required but a gallery is forbidden
+• Launch 2 April 2032. A deposit of ₹650 is due.",blog yes | gallery no | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C376,Mixed,"The maximum budget is ₹1.4 lakh. Launch tomorrow.
+A blog is required but a gallery is forbidden.",blog yes | gallery no | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C377,Mixed,"An admin dashboard is required. The legacy platform had a gallery. The deadline is 2029-02-29. We can spend ₹85,000.","admin yes | gallery absent | timing open | budget =₹85,000",Fail,Fail,Pass,Pass,gallery unexpected task | gallery wanted absent got Confirmed yes gallery,,
+C378,Mixed,Launch 2 April 2032. A deposit of ₹650 is due; An admin dashboard is required. The legacy platform had a gallery.,admin yes | gallery absent | timing =2 April 2032 | budget missing,Fail,Fail,Pass,Pass,gallery unexpected task | gallery wanted absent got Confirmed yes gallery,,
+C379,Mixed,"An admin dashboard is required. The legacy platform had a gallery
+• The maximum budget is ₹1.4 lakh. Launch tomorrow.",admin yes | gallery absent | budget =maximum budget is ₹1.4 lakh | timing open,Fail,Fail,Pass,Pass,gallery unexpected task | gallery wanted absent got Confirmed yes gallery,,
+C380,Mixed,"बजट दो लाख रुपये है। Launch on 1 April 2031.
+An admin dashboard is required. The legacy platform had a gallery.","admin yes | gallery absent | budget =₹2,00,000 | timing =1 April 2031",Fail,Fail,Pass,Pass,gallery unexpected task | gallery wanted absent got Confirmed yes gallery,,
+C381,Mixed,Build a mobile app and a website. Maybe add live chat. Launch 2 April 2032. A deposit of ₹650 is due.,project yes | project_website yes | chat open | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C382,Mixed,The maximum budget is ₹1.4 lakh. Launch tomorrow; Build a mobile app and a website. Maybe add live chat.,project yes | project_website yes | chat open | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C383,Mixed,"Build a mobile app and a website. Maybe add live chat
+• बजट दो लाख रुपये है। Launch on 1 April 2031.","project yes | project_website yes | chat open | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C384,Mixed,"Deadline 2031-05-10. We have not settled the budget.
+Build a mobile app and a website. Maybe add live chat.",project yes | project_website yes | chat open | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C385,Mixed,📷 We supply photos. You supply the copy. No gallery. The maximum budget is ₹1.4 lakh. Launch tomorrow.,photos confirmed | copy confirmed | gallery no | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C386,Mixed,बजट दो लाख रुपये है। Launch on 1 April 2031; 📷 We supply photos. You supply the copy. No gallery.,"photos confirmed | copy confirmed | gallery no | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C387,Mixed,"📷 We supply photos. You supply the copy. No gallery
+• Deadline 2031-05-10. We have not settled the budget.",photos confirmed | copy confirmed | gallery no | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C388,Mixed,"Budget one lakh ten thousand rupees. Go live ASAP.
+📷 We supply photos. You supply the copy. No gallery.","photos confirmed | copy confirmed | gallery no | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C389,Mixed,A blog is a must. No blog. A blog is non-negotiable. बजट दो लाख रुपये है। Launch on 1 April 2031.,"blog conflict | budget =₹2,00,000 | timing =1 April 2031",Pass,Pass,Pass,Pass,,,
+C390,Mixed,Deadline 2031-05-10. We have not settled the budget; A blog is a must. No blog. A blog is non-negotiable.,blog conflict | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C391,Mixed,"A blog is a must. No blog. A blog is non-negotiable
+• Budget one lakh ten thousand rupees. Go live ASAP.","blog conflict | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C392,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000.
+A blog is a must. No blog. A blog is non-negotiable.","blog conflict | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C393,Mixed,Add the contact form and leave out the newsletter. Deadline 2031-05-10. We have not settled the budget.,form yes | newsletter no | timing =2031-05-10 | budget unsettled,Pass,Pass,Pass,Pass,,,
+C394,Mixed,Budget one lakh ten thousand rupees. Go live ASAP; Add the contact form and leave out the newsletter.,"form yes | newsletter no | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C395,Mixed,"Add the contact form and leave out the newsletter
+• The deadline is 2029-02-29. We can spend ₹85,000.","form yes | newsletter no | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C396,Mixed,"Launch 2 April 2032. A deposit of ₹650 is due.
+Add the contact form and leave out the newsletter.",form yes | newsletter no | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C397,Mixed,We need a booking system. Done when a guest receives confirmation. Budget one lakh ten thousand rupees. Go live ASAP.,"booking yes | approval confirmed | budget =₹1,10,000 | timing open",Pass,Pass,Pass,Pass,,,
+C398,Mixed,"The deadline is 2029-02-29. We can spend ₹85,000; We need a booking system. Done when a guest receives confirmation.","booking yes | approval confirmed | timing open | budget =₹85,000",Pass,Pass,Pass,Pass,,,
+C399,Mixed,"We need a booking system. Done when a guest receives confirmation
+• Launch 2 April 2032. A deposit of ₹650 is due.",booking yes | approval confirmed | timing =2 April 2032 | budget missing,Pass,Pass,Pass,Pass,,,
+C400,Mixed,"The maximum budget is ₹1.4 lakh. Launch tomorrow.
+We need a booking system. Done when a guest receives confirmation.",booking yes | approval confirmed | budget =maximum budget is ₹1.4 lakh | timing open,Pass,Pass,Pass,Pass,,,
+C401,Holdout,The directors have put the photo gallery on the back burner. A sleek website is required. Do not include online payments.,gallery open | style open | project yes | payments no,Fail,Pass,Pass,Pass,gallery unexpected task | gallery wanted open got Confirmed yes photo gallery,,
+C402,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The directors have put the contact form on the back burner.,"form open | timing =14 April 2031 | budget =₹1,45,000",Fail,Pass,Pass,Pass,form unexpected task | form wanted open got Confirmed yes contact form,,
+C403,Holdout,"The directors have put the shopping cart on the back burner
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",cart open | photos confirmed | pages conflict,Fail,Pass,Pass,Pass,cart unexpected task | cart wanted open got Confirmed yes shopping cart,,
+C404,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The directors have put the checkout on the back burner.","checkout open | budget =₹1,25,500 | menu yes | payments no",Fail,Pass,Pass,Pass,checkout unexpected task | checkout wanted open got Confirmed yes checkout,,
+C405,Holdout,The booking system was floated as an idea at the workshop. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.,"booking open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C406,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About; The blog was floated as an idea at the workshop.",blog open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C407,Holdout,"The customer login was floated as an idea at the workshop
+• Budget ₹1,25,500. We need a digital menu. No online payments.","login open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C408,Holdout,"A sleek website is required. Do not include online payments.
+The SEO was floated as an idea at the workshop.",seo open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C409,Holdout,"Our sponsor insists on the newsletter for launch. Our team will provide the photos. Build five pages: Home, Pricing and About.",newsletter yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C410,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments; Our sponsor insists on the live chat for launch.","chat yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C411,Holdout,"Our sponsor insists on the location map for launch
+• A sleek website is required. Do not include online payments.",map yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C412,Holdout,"Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.
+Our sponsor insists on the search bar for launch.","search yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C413,Holdout,"We are torn about including the contact form. Budget ₹1,25,500. We need a digital menu. No online payments.","form open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C414,Holdout,A sleek website is required. Do not include online payments; We are torn about including the shopping cart.,cart open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C415,Holdout,"We are torn about including the checkout
+• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.","checkout open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C416,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About.
+We are torn about including the gift wrapping selector.",gift open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C417,Holdout,The blog is contingent upon finance signing off. A sleek website is required. Do not include online payments.,blog open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C418,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The customer login is contingent upon finance signing off.,"login open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C419,Holdout,"The SEO is contingent upon finance signing off
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",seo open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C420,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The admin dashboard is contingent upon finance signing off.","admin open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C421,Holdout,The live chat is definitely part of the first delivery. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.,"chat yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C422,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About; The location map is definitely part of the first delivery.",map yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C423,Holdout,"The search bar is definitely part of the first delivery
+• Budget ₹1,25,500. We need a digital menu. No online payments.","search yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C424,Holdout,"A sleek website is required. Do not include online payments.
+The product catalogue is definitely part of the first delivery.",catalogue yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C425,Holdout,"The shopping cart is in abeyance until the next vote. Our team will provide the photos. Build five pages: Home, Pricing and About.",cart open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C426,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments; The checkout is in abeyance until the next vote.","checkout open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C427,Holdout,"The gift wrapping selector is in abeyance until the next vote
+• A sleek website is required. Do not include online payments.",gift open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C428,Holdout,"Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.
+The photo gallery is in abeyance until the next vote.","gallery open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C429,Holdout,"Our steering group has yet to greenlight the customer login. Budget ₹1,25,500. We need a digital menu. No online payments.","login open | budget =₹1,25,500 | menu yes | payments no",Fail,Fail,Fail,Pass,login unexpected task | login wanted open got Confirmed yes customer login,login unexpected task | login wanted open got Confirmed yes customer login,
+C430,Holdout,A sleek website is required. Do not include online payments; Our steering group has yet to greenlight the SEO.,seo open | style open | project yes | payments no,Fail,Fail,Fail,Pass,seo unexpected task | seo wanted open got Confirmed yes SEO,seo unexpected task | seo wanted open got Confirmed yes SEO,
+C431,Holdout,"Our steering group has yet to greenlight the admin dashboard
+• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.","admin open | timing =14 April 2031 | budget =₹1,45,000",Fail,Fail,Fail,Pass,admin unexpected task | admin wanted open got Confirmed yes admin dashboard,admin unexpected task | admin wanted open got Confirmed yes admin dashboard,
+C432,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About.
+Our steering group has yet to greenlight the booking system.",booking open | photos confirmed | pages conflict,Fail,Fail,Fail,Pass,booking unexpected task | booking wanted open got Confirmed yes booking system,booking unexpected task | booking wanted open got Confirmed yes booking system,
+C433,Holdout,The location map is vital for opening day. A sleek website is required. Do not include online payments.,map yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C434,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The search bar is vital for opening day.,"search yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C435,Holdout,"The product catalogue is vital for opening day
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",catalogue yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C436,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The newsletter is vital for opening day.","newsletter yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C437,Holdout,The checkout is on our wish list. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.,"checkout open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C438,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About; The gift wrapping selector is on our wish list.",gift open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C439,Holdout,"The photo gallery is on our wish list
+• Budget ₹1,25,500. We need a digital menu. No online payments.","gallery open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C440,Holdout,"A sleek website is required. Do not include online payments.
+The contact form is on our wish list.",form open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C441,Holdout,"There is no appetite for the SEO. Our team will provide the photos. Build five pages: Home, Pricing and About.",seo hold | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C442,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments; There is no appetite for the admin dashboard.","admin hold | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C443,Holdout,"There is no appetite for the booking system
+• A sleek website is required. Do not include online payments.",booking hold | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C444,Holdout,"Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.
+There is no appetite for the blog.","blog hold | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C445,Holdout,"Please make sure the search bar is included in version one. Budget ₹1,25,500. We need a digital menu. No online payments.","search yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C446,Holdout,A sleek website is required. Do not include online payments; Please make sure the product catalogue is included in version one.,catalogue yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C447,Holdout,"Please make sure the newsletter is included in version one
+• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.","newsletter yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C448,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About.
+Please make sure the live chat is included in version one.",chat yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C449,Holdout,The gift wrapping selector remains a point of contention. A sleek website is required. Do not include online payments.,gift open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C450,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The photo gallery remains a point of contention.,"gallery open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C451,Holdout,"The contact form remains a point of contention
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",form open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C452,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The shopping cart remains a point of contention.","cart open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C453,Holdout,The admin dashboard has been explicitly left out. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.,"admin no | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C454,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About; The booking system has been explicitly left out.",booking no | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C455,Holdout,"The blog has been explicitly left out
+• Budget ₹1,25,500. We need a digital menu. No online payments.","blog no | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C456,Holdout,"A sleek website is required. Do not include online payments.
+The customer login has been explicitly left out.",login no | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C457,Holdout,"The owners are still pondering the product catalogue. Our team will provide the photos. Build five pages: Home, Pricing and About.",catalogue open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C458,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments; The owners are still pondering the newsletter.","newsletter open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C459,Holdout,"The owners are still pondering the live chat
+• A sleek website is required. Do not include online payments.",chat open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C460,Holdout,"Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.
+The owners are still pondering the location map.","map open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C461,Holdout,"The photo gallery will be revisited after the launch. Budget ₹1,25,500. We need a digital menu. No online payments.","gallery open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C462,Holdout,A sleek website is required. Do not include online payments; The contact form will be revisited after the launch.,form open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C463,Holdout,"The shopping cart will be revisited after the launch
+• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.","cart open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C464,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About.
+The checkout will be revisited after the launch.",checkout open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C465,Holdout,The booking system was unanimously approved this morning. A sleek website is required. Do not include online payments.,booking yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C466,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The blog was unanimously approved this morning.,"blog yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C467,Holdout,"The customer login was unanimously approved this morning
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",login yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C468,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The SEO was unanimously approved this morning.","seo yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C469,Holdout,Our committee is leaning towards the newsletter. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.,"newsletter open | timing =14 April 2031 | budget =₹1,45,000",Fail,Fail,Pass,Pass,newsletter unexpected task | newsletter wanted open got Confirmed yes newsletter,,
+C470,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About; Our committee is leaning towards the live chat.",chat open | photos confirmed | pages conflict,Fail,Fail,Pass,Pass,chat unexpected task | chat wanted open got Confirmed yes live chat,,
+C471,Holdout,"Our committee is leaning towards the location map
+• Budget ₹1,25,500. We need a digital menu. No online payments.","map open | budget =₹1,25,500 | menu yes | payments no",Fail,Fail,Pass,Pass,map unexpected task | map wanted open got Confirmed yes location map,,
+C472,Holdout,"A sleek website is required. Do not include online payments.
+Our committee is leaning towards the search bar.",search open | style open | project yes | payments no,Fail,Fail,Pass,Pass,search unexpected task | search wanted open got Confirmed yes search bar,,
+C473,Holdout,"We are open to a contact form if time allows. Our team will provide the photos. Build five pages: Home, Pricing and About.",form open | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C474,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments; We are open to a shopping cart if time allows.","cart open | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C475,Holdout,"We are open to a checkout if time allows
+• A sleek website is required. Do not include online payments.",checkout open | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C476,Holdout,"Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.
+We are open to a gift wrapping selector if time allows.","gift open | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C477,Holdout,"We depend on the blog for the initial rollout. Budget ₹1,25,500. We need a digital menu. No online payments.","blog yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C478,Holdout,A sleek website is required. Do not include online payments; We depend on the customer login for the initial rollout.,login yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C479,Holdout,"We depend on the SEO for the initial rollout
+• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.","seo yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C480,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About.
+We depend on the admin dashboard for the initial rollout.",admin yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C481,Holdout,The live chat is awaiting a final verdict. A sleek website is required. Do not include online payments.,chat open | style open | project yes | payments no,Fail,Fail,Fail,Pass,chat unexpected task | chat wanted open got Confirmed yes live chat,chat unexpected task | chat wanted open got Confirmed yes live chat,
+C482,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The location map is awaiting a final verdict.,"map open | timing =14 April 2031 | budget =₹1,45,000",Fail,Fail,Fail,Pass,map unexpected task | map wanted open got Confirmed yes location map,map unexpected task | map wanted open got Confirmed yes location map,
+C483,Holdout,"The search bar is awaiting a final verdict
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",search open | photos confirmed | pages conflict,Fail,Fail,Fail,Pass,search unexpected task | search wanted open got Confirmed yes search bar,search unexpected task | search wanted open got Confirmed yes search bar,
+C484,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The product catalogue is awaiting a final verdict.","catalogue open | budget =₹1,25,500 | menu yes | payments no",Fail,Fail,Fail,Pass,catalogue unexpected task | catalogue wanted open got Confirmed yes product catalogue,catalogue unexpected task | catalogue wanted open got Confirmed yes product catalogue,
+C485,Holdout,The board is split on the shopping cart. Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.,"cart open | timing =14 April 2031 | budget =₹1,45,000",Fail,Fail,Pass,Pass,cart unexpected task | cart wanted open got Confirmed yes shopping cart,,
+C486,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About; The board is split on the checkout.",checkout open | photos confirmed | pages conflict,Fail,Fail,Pass,Pass,checkout unexpected task | checkout wanted open got Confirmed yes checkout,,
+C487,Holdout,"The board is split on the gift wrapping selector
+• Budget ₹1,25,500. We need a digital menu. No online payments.","gift open | budget =₹1,25,500 | menu yes | payments no",Fail,Fail,Pass,Pass,gift unexpected task | gift wanted open got Confirmed yes gift wrapping selector,,
+C488,Holdout,"A sleek website is required. Do not include online payments.
+The board is split on the photo gallery.",gallery open | style open | project yes | payments no,Fail,Fail,Pass,Pass,gallery unexpected task | gallery wanted open got Confirmed yes photo gallery,,
+C489,Holdout,"The customer login is merely a proposal at present. Our team will provide the photos. Build five pages: Home, Pricing and About.",login open | photos confirmed | pages conflict,Fail,Fail,Fail,Pass,login unexpected task | login wanted open got Confirmed yes customer login,login unexpected task | login wanted open got Confirmed yes customer login,
+C490,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments; The SEO is merely a proposal at present.","seo open | budget =₹1,25,500 | menu yes | payments no",Fail,Fail,Fail,Pass,seo unexpected task | seo wanted open got Confirmed yes SEO,seo unexpected task | seo wanted open got Confirmed yes SEO,
+C491,Holdout,"The admin dashboard is merely a proposal at present
+• A sleek website is required. Do not include online payments.",admin open | style open | project yes | payments no,Fail,Fail,Fail,Pass,admin unexpected task | admin wanted open got Confirmed yes admin dashboard,admin unexpected task | admin wanted open got Confirmed yes admin dashboard,
+C492,Holdout,"Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.
+The booking system is merely a proposal at present.","booking open | timing =14 April 2031 | budget =₹1,45,000",Fail,Fail,Fail,Pass,booking unexpected task | booking wanted open got Confirmed yes booking system,booking unexpected task | booking wanted open got Confirmed yes booking system,
+C493,Holdout,"The location map is critical for this delivery. Budget ₹1,25,500. We need a digital menu. No online payments.","map yes | budget =₹1,25,500 | menu yes | payments no",Pass,Pass,Pass,Pass,,,
+C494,Holdout,A sleek website is required. Do not include online payments; The search bar is critical for this delivery.,search yes | style open | project yes | payments no,Pass,Pass,Pass,Pass,,,
+C495,Holdout,"The product catalogue is critical for this delivery
+• Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees.","catalogue yes | timing =14 April 2031 | budget =₹1,45,000",Pass,Pass,Pass,Pass,,,
+C496,Holdout,"Our team will provide the photos. Build five pages: Home, Pricing and About.
+The newsletter is critical for this delivery.",newsletter yes | photos confirmed | pages conflict,Pass,Pass,Pass,Pass,,,
+C497,Holdout,The checkout would be a welcome bonus. A sleek website is required. Do not include online payments.,checkout open | style open | project yes | payments no,Fail,Pass,Pass,Pass,checkout unexpected task | checkout wanted open got Confirmed yes checkout,,
+C498,Holdout,Launch by 14 April 2031. We can spend one lakh forty-five thousand rupees; The gift wrapping selector would be a welcome bonus.,"gift open | timing =14 April 2031 | budget =₹1,45,000",Fail,Pass,Pass,Pass,gift unexpected task | gift wanted open got Confirmed yes gift wrapping selector,,
+C499,Holdout,"The photo gallery would be a welcome bonus
+• Our team will provide the photos. Build five pages: Home, Pricing and About.",gallery open | photos confirmed | pages conflict,Fail,Pass,Pass,Pass,gallery unexpected task | gallery wanted open got Confirmed yes photo gallery,,
+C500,Holdout,"Budget ₹1,25,500. We need a digital menu. No online payments.
+The contact form would be a welcome bonus.","form open | budget =₹1,25,500 | menu yes | payments no",Fail,Pass,Pass,Pass,form unexpected task | form wanted open got Confirmed yes contact form,,

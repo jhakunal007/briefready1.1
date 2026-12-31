@@ -1,0 +1,101 @@
+﻿ID,Synthetic sentence,Target feature,Expected action,Previous classifier,New classifier,Previous app,First app evaluation,Final app retest,Previous review score,New review score
+E001,The regional directors still have mixed feelings about the newsletter,newsletter,review,review,review,review,review,review,0.9826,0.9983
+E002,The regional directors insist the newsletter ships at opening,newsletter,clear,clear,clear,clear,clear,clear,0.2441,0.1814
+E003,We're pricing the gallery before giving anyone the go ahead,gallery,review,clear,clear,clear,clear,review,0.506,0.1823
+E004,I've paid for the gallery as part of this build,gallery,clear,clear,clear,clear,clear,clear,0.095,0.0026
+E005,Treat the contact form as a talking point for Monday,contact form,review,clear,review,clear,review,review,0.5298,0.7226
+E006,Treat the contact form as a firm deliverable for Monday,contact form,clear,clear,clear,clear,clear,clear,0.4163,0.1765
+E007,The shopping cart is sitting in the parking lot for now,shopping cart,review,review,review,review,review,review,0.6772,0.8823
+E008,The shopping cart is in the scope we signed last night,shopping cart,clear,clear,clear,clear,clear,clear,0.1461,0.0138
+E009,Our editor wants to know what an blog would cost,blog,review,review,review,review,review,review,0.7777,0.9978
+E010,Our editor expects the blog to work by press day,blog,clear,clear,clear,clear,clear,clear,0.073,0.0103
+E011,It's too early to promise the booking system to our members,booking system,review,clear,clear,clear,clear,review,0.36,0.4305
+E012,We promised our members the booking system on day one,booking system,clear,clear,clear,clear,clear,clear,0.3327,0.2648
+E013,Whether we do the live chat depends on the donation drive,live chat,review,review,review,review,review,review,0.9068,0.9804
+E014,Your first delivery has to include the live chat,live chat,clear,clear,clear,clear,clear,clear,0.0479,0.0501
+E015,Could we price the admin dashboard separately before we decide?,admin dashboard,review,review,review,review,review,review,0.9023,0.9985
+E016,Please give all visitors access to the admin dashboard,admin dashboard,clear,clear,clear,clear,clear,clear,0.4144,0.2048
+E017,My business partner is still on the fence about the customer login,customer login,review,review,review,review,review,review,0.9929,0.9996
+E018,My business partner gave the customer login the go ahead,customer login,clear,clear,clear,clear,clear,clear,0.0566,0.0172
+E019,The board struck the payment gateway from this month's release,payment gateway,review,review,review,review,review,review,0.6564,0.8546
+E020,The board reinstated the payment gateway for this release,payment gateway,clear,clear,clear,clear,clear,clear,0.5619,0.1657
+E021,The newsletter is still a grey area in our brief,newsletter,review,review,review,review,review,review,0.7733,0.8234
+E022,The newsletter is fixed in the final specification,newsletter,clear,clear,clear,clear,clear,clear,0.2356,0.1158
+E023,Put a pin in the gallery while we check the budget,gallery,review,review,review,review,review,review,0.7812,0.8543
+E024,Put the gallery in the release going out this week,gallery,clear,review,review,review,review,clear,0.6753,0.7719
+E025,The contact form got a mention in the workshop,contact form,review,clear,clear,clear,clear,review,0.4477,0.5129
+E026,The contact form got the green light in the workshop,contact form,clear,clear,clear,clear,clear,clear,0.1572,0.2454
+E027,It would be great to have the shopping cart someday,shopping cart,review,review,review,review,review,review,0.8432,0.9697
+E028,It is essential that we have the shopping cart ready,shopping cart,clear,clear,clear,clear,clear,clear,0.0437,0.0088
+E029,I'm waiting for the trustees to clear the blog,blog,review,clear,review,clear,review,review,0.4584,0.9324
+E030,The trustees have officially cleared the blog for delivery,blog,clear,clear,clear,clear,clear,clear,0.3193,0.0365
+E031,For our studio the booking system is a wish rather than a commitment,booking system,review,clear,clear,clear,clear,review,0.5543,0.4611
+E032,For our studio the booking system is a launch requirement,booking system,clear,clear,clear,clear,clear,clear,0.0619,0.0054
+E033,We have no firm decision about the live chat,live chat,review,review,review,review,review,review,0.9708,0.9871
+E034,We have a binding agreement covering the live chat,live chat,clear,clear,clear,clear,clear,clear,0.5274,0.1714
+E035,The admin dashboard could work if our grant comes through,admin dashboard,review,review,review,review,review,review,0.5921,0.9466
+E036,Build the admin dashboard for the grant recipients,admin dashboard,clear,clear,clear,clear,clear,clear,0.2366,0.2758
+E037,Our finance team is running the numbers on the customer login,customer login,review,review,review,review,review,review,0.6945,0.7863
+E038,Our finance team signed off the customer login this afternoon,customer login,clear,clear,clear,clear,clear,clear,0.1606,0.0208
+E039,There is a chance we will ask for an payment gateway,payment gateway,review,review,review,review,review,review,0.6244,0.9467
+E040,We are asking you to implement the payment gateway this sprint,payment gateway,clear,clear,clear,clear,clear,clear,0.2711,0.0017
+E041,The newsletter can slide into a later milestone,newsletter,review,review,review,review,review,review,0.6917,0.9149
+E042,The newsletter is due with the other launch features,newsletter,clear,clear,clear,clear,clear,clear,0.1006,0.0245
+E043,The gallery slipped off the first delivery schedule,gallery,review,clear,clear,clear,clear,review,0.1571,0.4989
+E044,The gallery made the cut for delivery on Friday,gallery,clear,clear,clear,clear,clear,clear,0.335,0.0702
+E045,We should check demand before commissioning the contact form,contact form,review,review,review,review,review,review,0.6358,0.827
+E046,The client commissioned the contact form for returning users,contact form,clear,clear,clear,clear,clear,clear,0.0639,0.0548
+E047,There is still debate around the shopping cart,shopping cart,review,review,review,review,review,review,0.9401,0.9656
+E048,Our debate is over and the shopping cart is approved,shopping cart,clear,clear,clear,clear,clear,clear,0.1911,0.0418
+E049,Pricing for the blog is all we need today,blog,review,clear,clear,clear,clear,review,0.2993,0.1614
+E050,What we need today is a functioning blog,blog,clear,clear,clear,clear,clear,clear,0.442,0.5431
+E051,Defer the booking system until the new quarter starts,booking system,review,review,review,review,review,review,0.845,0.6652
+E052,Deliver the booking system before the new quarter starts,booking system,clear,clear,clear,clear,clear,clear,0.5779,0.2781
+E053,Leave the live chat as a suggestion in the mockup,live chat,review,clear,review,clear,review,review,0.5713,0.9554
+E054,The mockup was approved including the live chat,live chat,clear,clear,clear,clear,clear,clear,0.0736,0.019
+E055,We have put the admin dashboard aside until the next planning cycle,admin dashboard,review,review,review,review,review,review,0.971,0.8245
+E056,We assigned you the admin dashboard in this planning cycle,admin dashboard,clear,clear,clear,clear,clear,clear,0.3716,0.0823
+E057,The customer login hasn't been cleared by procurement,customer login,review,review,clear,review,clear,review,0.6802,0.3634
+E058,Procurement has authorised work on the customer login,customer login,clear,clear,clear,clear,clear,clear,0.0435,0.0317
+E059,Our owner is still mulling over the payment gateway,payment gateway,review,review,review,review,review,review,0.9461,0.9904
+E060,Our owner has explicitly requested the payment gateway,payment gateway,clear,clear,clear,clear,clear,clear,0.1245,0.0245
+E061,The newsletter is a backup plan in case of delays,newsletter,review,clear,clear,clear,clear,review,0.35,0.3698
+E062,The newsletter is a prerequisite for handover,newsletter,clear,clear,clear,clear,clear,clear,0.4936,0.4972
+E063,I would like to discuss adding the gallery with my team,gallery,review,clear,review,clear,review,review,0.1408,0.9753
+E064,I would like you to add the gallery for my team,gallery,clear,clear,clear,clear,clear,clear,0.0484,0.0513
+E065,Could the contact form wait until our next fundraiser?,contact form,review,review,review,review,review,review,0.9089,0.9572
+E066,The contact form must be ready for the fundraiser,contact form,clear,clear,clear,clear,clear,clear,0.0224,0.0017
+E067,The shopping cart is still up in the air after our call,shopping cart,review,review,review,review,review,review,0.8501,0.9843
+E068,The shopping cart was agreed during our call,shopping cart,clear,clear,clear,clear,clear,clear,0.2839,0.0867
+E069,One of our volunteers suggested an blog,blog,review,review,review,review,review,review,0.685,0.6853
+E070,The volunteers need the blog on the final build,blog,clear,clear,clear,clear,clear,clear,0.0479,0.0269
+E071,The booking system remains subject to the landlord's consent,booking system,review,review,review,review,review,review,0.8701,0.9636
+E072,The landlord insists that the booking system be included,booking system,clear,clear,clear,clear,clear,clear,0.0127,0.005
+E073,We are testing the waters with the live chat,live chat,review,clear,clear,clear,clear,review,0.1493,0.1797
+E074,We are going ahead with the live chat for all users,live chat,clear,clear,clear,clear,clear,clear,0.006,0.005
+E075,Someone floated adding the admin dashboard at yesterday's meeting,admin dashboard,review,clear,review,clear,review,review,0.5682,0.6182
+E076,The client approved adding the admin dashboard in yesterday's meeting,admin dashboard,clear,clear,clear,clear,clear,clear,0.1091,0.0538
+E077,Let's keep the customer login on our wish list for now,customer login,review,review,review,review,review,review,0.9183,0.9961
+E078,Let's make the customer login part of this delivery,customer login,clear,clear,clear,clear,clear,clear,0.1433,0.0022
+E079,The payment gateway needs one more vote before we commit,payment gateway,review,review,review,review,review,review,0.8806,0.9895
+E080,The committee voted to include the payment gateway in this build,payment gateway,clear,clear,clear,clear,clear,clear,0.0855,0.0113
+E081,newsletter ka approval abhi baaki hai,newsletter,review,review,review,review,review,review,0.6147,0.9695
+E082,newsletter zaroor lagana hai launch par,newsletter,clear,clear,clear,clear,clear,clear,0.2732,0.0318
+E083,gallery ke liye pehle owner se poochna padega,gallery,review,clear,review,clear,review,review,0.4563,0.964
+E084,Owner ne gallery ke liye haan kar di hai,gallery,clear,clear,clear,clear,clear,clear,0.4563,0.148
+E085,contact form ka decision kal hoga,contact form,review,review,review,review,review,review,0.6066,0.983
+E086,contact form aaj hi add kar do,contact form,clear,clear,clear,clear,clear,clear,0.3443,0.0151
+E087,Abhi shopping cart sirf ek idea hai,shopping cart,review,review,review,review,review,review,0.6684,0.8551
+E088,Abhi shopping cart banana zaroori hai,shopping cart,clear,clear,clear,clear,clear,clear,0.4929,0.2073
+E089,blog ka kharcha batao pehle,blog,review,clear,review,clear,review,review,0.4929,0.9528
+E090,blog ka kaam shuru kar do,blog,clear,clear,clear,clear,clear,clear,0.5349,0.1283
+E091,The booking system is still being assessed by our legal adviser,booking system,review,review,review,review,review,review,0.8534,0.8426
+E092,The booking system is an agreed legal requirement,booking system,clear,clear,clear,clear,clear,clear,0.0959,0.0026
+E093,Our intention is to explore the live chat in a prototype,live chat,review,clear,review,clear,review,review,0.5058,0.949
+E094,Include the live chat in the working prototype,live chat,clear,clear,clear,clear,clear,clear,0.0989,0.0406
+E095,I'm tempted by an admin dashboard but need time to think,admin dashboard,review,clear,review,clear,clear,review,0.5263,0.8391
+E096,I need the admin dashboard connected to the rest of the product,admin dashboard,clear,clear,clear,clear,clear,clear,0.0666,0.0729
+E097,Our draft mentions an customer login as an option,customer login,review,clear,review,clear,review,review,0.5672,0.8891
+E098,Our final order specifically lists the customer login,customer login,clear,clear,clear,clear,clear,clear,0.111,0.0466
+E099,We have not committed any resources to the payment gateway,payment gateway,review,review,review,review,review,review,0.9545,0.9849
+E100,We have committed resources to building the payment gateway,payment gateway,clear,clear,clear,clear,clear,clear,0.4844,0.1368

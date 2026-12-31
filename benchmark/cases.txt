@@ -1,0 +1,110 @@
+# Routine briefs
+Create a hotel website with a booking system and a gallery. We supply the photos.|project booking gallery|photos:+ bookingFlow:?
+Please build a landing page with a contact form for our pottery club.|project form|formFields:? budget:? timing:?
+Set up a shop, a product catalogue and a shopping cart. Enable checkout.|project catalogue cart checkout|
+Our new website needs a search bar and customer login. We will send the content.|project search login|content:+
+Build a mobile app with live chat for residents.|project chat|budget:? timing:?
+Design a web portal with SSO, a newsletter and a map.|project sso newsletter map|
+Build a bakery site. Include a menu and online ordering.|project menu orders|
+I need an online store with online payments and gift wrapping.|project payments gift|
+A business website with an enquiry form and customer reviews, please.|project form reviews|formFields:?
+We need a restaurant website. Let diners book a table. Provide a location map.|project booking map|bookingFlow:?
+# Exclusions and mixed scope
+Add a blog, not a newsletter, for our student readers.|blog|newsletter:-
+Keep the shopping cart and ditch checkout for the pilot.|cart|checkout:-
+A gallery is required, excluding live chat.|gallery|chat:-
+We have zero interest in a blog. A contact form is essential.|form|blog:hold
+We want a menu but no booking or online ordering.|menu|booking:- orders:-
+Leave the newsletter out of this build. Retain the gallery.|gallery|newsletter:-
+A blog is fine, but please do not skip the contact form.|form|blog:hold
+No login needed for checkout. Include guest checkout.|checkout|login:-
+Online payments are strictly off limits. Keep the catalogue as a product catalogue.|catalogue|payments:hold
+Include a photo gallery without adding a contact form.|gallery|form:-
+# Conditions and future work
+Ship the website first. Payments belong in version three.|project|payments:open
+Booking is dependent upon council consent. Build the menu today.|menu|booking:open
+A newsletter would be handy provided our sponsor signs off. Launch a blog now.|blog|newsletter:open
+A gallery can wait until after opening day. We need a search bar now.|search|gallery:open
+If the grant comes through, enable checkout and login. Otherwise stick to the cart.|cart|checkout:open login:open
+A contact form is mandatory and a newsletter is optional.|form|newsletter:open
+We are evaluating a blog for the alumni group. Implement the map.|map|blog:open
+Phase 2 should cover live chat. Include the contact form at launch.|form|chat:open
+The blog is a possibility, whereas the newsletter has been signed off.|newsletter|blog:open
+We need a web portal with either SSO or customer login.|project|sso:open login:open
+# Conflicts and corrections
+Include a gallery for the event. A gallery is strictly forbidden.||gallery:conflict
+No checkout. Checkout is a must for launch. Add login.|login|checkout:conflict
+The shop needs a cart. Scratch that, remove the cart.|project|cart:hold
+A blog is required. A newsletter is required. The latter is unnecessary.|blog|newsletter:hold
+The gallery and newsletter are both required. Drop the former.|newsletter|gallery:hold
+The old site had a menu. Our replacement needs a booking system only.|booking|menu:off
+Create a contact form. Do not include a contact form. Launch a blog.|blog|form:conflict
+We initially requested a gallery. We changed our minds and no longer want one.||gallery:hold
+Build a shop. Don't include payments. Enable online payments.|project|payments:conflict
+Choose between a blog and a newsletter. We cannot build both.||blog:open newsletter:open
+# Budgets and currencies
+Our total budget is three lakh seventy-two thousand rupees. Add a blog.|blog|budget:=₹3,72,000
+The budget must not exceed ₹1,75,000. No cart.||budget:~1,75,000 cart:-
+We can spend two hundred and forty thousand dollars.||budget:=$240,000
+Budget is ₹45,000 plus 12% GST. Build a brochure.|project|budget:hold
+The budget is INR 1.25 crore. The monthly maintenance fee is ₹4,500.||budget:=INR_1.25_crore
+Our maximum spend is Rs. 90,000.||budget:cap
+We can pay 65k for the project. Currency to be decided.||budget:hold
+I paid ₹32,000 for the old site. The new project budget is ₹78,900.||budget:=₹78,900
+Budget is one and a half lakh rupees.||budget:hold
+We have ₹2,00,000 for the entire project, including taxes.||budget:hold
+# Dates and milestones
+Ship on 29 February 2036. Kickoff is on 7 August 2035.||timing:=29_February_2036
+The launch is scheduled for February 29, 2035.||timing:open
+We need it live by 31/01/2032. Please check the date format.||timing:open
+Final delivery by 19 March 2030. The first draft is due 2 March 2030.||timing:=19_March_2030
+Launch on 2030-02-11. Go live on February 11, 2030.||timing:+
+Please launch within six weeks of our approval.||timing:open
+Launch no sooner than 6 March 2030.||timing:lower
+Go live by 20 June 2025.||timing:open
+The client meeting is on 9 October 2032. No release date yet.||timing:hold
+Launch by 4 May 2031. Launch by 6 May 2031.||timing:conflict
+# Pages and responsibility
+Build five pages: Home, Shop, Shipping, Returns and Help.|pages|pages:~Returns
+We need four pages: Home, Staff and Contact.||pages:conflict
+Prepare six to eight pages for approval.||pages:open
+I supply images. You supply copy. Build a gallery.|gallery|photos:~I_supply copy:~You_supply
+Our client sends the photos and the developer writes the text.||photos:~client copy:~developer
+We will send images by 12 May 2030. The site must go live by 10 June 2030.||photos:+ timing:=10_June_2030
+Copy comes from us. Pictures come from you.||copy:+ photos:+
+We supply all copy. The agency supplies all copy.||copy:conflict
+We need a contact form. Done when the form emails our office.|form|approval:+
+A landing page with a gallery. We might provide the photos.|project gallery|photos:open
+# Uncommon features
+Build a web app with passwordless sign-in and a multilingual interface.|project login localisation|
+Please implement a wishlist and a shopping cart.|wishlist cart|
+Create a site with a product catalogue and stock alerts.|project catalogue stock_alerts|
+Add a dark mode toggle and live chat.|dark_mode chat|
+We need a responsive layout with a location map and a WhatsApp integration.|mobile map chat|
+Add an admin dashboard with role-based access control and SSO.|admin access sso|
+Set up appointment booking with SMS reminders.|booking sms|
+Please add faceted search with advanced filters and customer reviews.|filters reviews|
+The project requires an invoice generator and a refund tracker.|invoice_generator refund_tracker|
+Create a donation page with recurring donations and PayPal.|pages recurring_donations payments|
+# Hinglish and informal
+Ek website chahiye, gallery bhi chahiye. Payments nahi chahiye.|project gallery|payments:-
+Humein ek shop chahiye lekin checkout mat lagana.|project|checkout:-
+Budget teen lakh pachas hazaar rupaye hai. Include a menu.|menu|budget:=₹3,50,000
+Booking abhi nahi chahiye. Contact form zaroori hai.|form|booking:hold
+Photo gallery ka decision abhi pending hai. Login add kar do.|login|gallery:open
+Website bana do. Blog baad mein dekhenge.|project|blog:hold
+Budget dedh lakh rupaye hai.||budget:hold
+Pls add a contct form, no paymnts.|form|payments:hold
+बजट चार लाख बीस हजार रुपये है। ऑनलाइन पेमेंट नहीं चाहिए।||budget:=₹4,20,000 payments:off
+We want a site asap!! maybe a blog?? 📱 Need a contact form.|project form|timing:open blog:open
+# Client replies
+We could add a newsletter for alumni.||newsletter:open|newsletter/yes/No thanks, please skip it./block
+Maybe add an enquiry form for wholesale customers.||form:open|form/yes/Yes, include it in the build./add
+Launch the site soon.|project|timing:open|timing/yes/Go live on 31 September 2030./block
+We need a website for our team.|project|budget:?|budget/yes/Two lakh thirty thousand rupees./₹2,30,000
+A gallery is optional for the opening week.||gallery:open|gallery/yes/Still waiting on the committee./block
+Add online payments if feasible.||payments:open|payments/exclude/Yes, please add this now./block
+Maybe add a booking system for the spa.||booking:open|booking/yes/Only once the licence is granted./block
+We need a mobile application.|project|timing:?|timing/yes/Go live on 2033-08-07./accept
+A blog might be useful but we need to ask first.||blog:open|blog/exclude/We have ruled that out./exclude
+Our team may want a location map.||map:open|map/yes/We have not decided yet./block
